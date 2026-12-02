@@ -1,31 +1,32 @@
 {
  "hub": "Knowledge-Hub NCD/Chronische Krankheiten",
  "domain": "ncd.m-vf.de",
- "datum": "2026-12-01",
+ "datum": "2026-12-02",
  "stand": "terminiert",
- "titel": "MVF NCD-Newsletter 01.12.2026",
- "betreff": "Neueste Studien - NCD und chronische Krankheiten – 1. Dezember 2026",
- "anzahl": 6,
+ "titel": "MVF NCD-Newsletter 02.12.2026",
+ "betreff": "Neueste Studien - NCD und chronische Krankheiten – 2. Dezember 2026",
+ "anzahl": 7,
  "pmids": [
-  "43111517",
-  "43111515",
-  "43107954",
-  "43107669",
-  "43105721",
-  "43105371"
+  "43118217",
+  "43118212",
+  "43117557",
+  "43114249",
+  "43114141",
+  "43046944",
+  "43008767"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100247",
- "termin_utc": "2026-12-01T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100293",
+ "termin_utc": "2026-12-02T09:00:00+00:00",
  "empfaenger": 15,
  "listengroesse": 5839,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 119,
+  "bekannt": 120,
   "pool": 48,
-  "gewaehlt": 6,
-  "neu": 6
+  "gewaehlt": 7,
+  "neu": 7
  },
  "rubriken": {
   "radar": "cbd3937ab6ad09f9",

@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ncd.m-vf.de/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://ncd.m-vf.de/studie/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://ncd.m-vf.de/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://ncd.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://ncd.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://ncd.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://ncd.m-vf.de/studie/43118217/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43118212/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43117557/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43114249/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43114141/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43046944/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ncd.m-vf.de/studie/43008767/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://ncd.m-vf.de/studie/43111517/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://ncd.m-vf.de/studie/43111515/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://ncd.m-vf.de/studie/43107954/</loc><lastmod>2026-12-01</lastmod></url>
