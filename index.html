@@ -2458,62 +2458,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "16. Dez. 2026, 03:17 Uhr";
+const SNAP_DATE = "17. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Viral Hepat", year:"2027", pmid:"43173528",
-    author:"Niehaus C et al.", pubdate:"Jan. 2027",
+    journal:"Clin Ter", year:"2027", pmid:"43170602",
+    author:"Kabil SE et al.", pubdate:"Jan. 2027",
+    added:"11.12.2026",
+    title:"Long-COVID-Patienten zeigen zentrale auditorische Verarbeitungsstörungen",
+    sum:"Vergleichstudie mit 75 Post-COVID-Patienten und 75 Kontrollen untersuchte Mismatch-Negativity (MMN) und P300-Komponente mittels Event-Related Potentials.",
+    result:"MMN-Amplitude war in mittleren und schweren Post-COVID-Gruppen signifikant niedriger als in milder Gruppe und Kontrollen (p&lt;0,001 unadjustiert/altersadjustiert), aber nicht signifikant nach zusätzlicher Rauch-Adjustierung (p=0,095). P300-Amplitude und -Latenz unterschieden sich nicht zwischen Gruppen. Höhere akute PaCO₂ war unabhängig mit niedrigerer P300-Amplitude assoziiert (β=-0,330; p=0,004).",
+    transfer:"Ägyptische Patientendaten, aber zentrale auditorische Verarbeitung und Raucheinfluss sind international relevant."
+  },
+  {
+    journal:"Medicine (Baltimore)", year:"2026", pmid:"43172288",
+    author:"Zheng F et al.", pubdate:"11.12.2026",
+    added:"11.12.2026",
+    title:"Lipidprofile vorhersagen schnelle Nierenfunktionsverschlechterung",
+    sum:"Kohortenstudie an 6181 Personen mit normaler Nierenfunktion untersuchte, welche Lipidparameter das Risiko für schnelle eGFR-Abnahme (≥5 mL/min/1,73 m² pro Jahr) vorhersagen.",
+    result:"Erhöhte Triglyzeride (OR 1,16), AIP (OR 1,60), CRI-I (OR 1,11), LCI (OR 1,01) und Restcholesterin (OR 1,36) waren mit höherem Risiko assoziiert; niedrigeres LDL-C war protektiv (OR 0,89). Restcholesterin zeigte höchste Vorhersagegüte (AUC 0,665 bei Normalgewicht). Effekte waren BMI- und geschlechtsspezifisch.",
+    transfer:"China-Kohortendaten, aber lipidabhängige Mechanismen sind populationsübergreifend relevant."
+  },
+  {
+    journal:"Medicine (Baltimore)", year:"2026", pmid:"43172262",
+    author:"Xiang W et al.", pubdate:"11.12.2026",
+    added:"11.12.2026",
+    title:"Interferon-haltige Kombinationen bessern HBeAg-Serokonversion bei Hepatitis B",
+    sum:"Retrospektive Kohortenstudie mit 300 Hepatitis-B-Patienten verglich fünf antivirale Regimen über bis zu 5 Jahre hinsichtlich viraler Suppression, Serokonversion und Hepatokarzinom-Inzidenz.",
+    result:"Interferon-basierte Kombinationen führten zu stärkerer HBV-DNA-Suppression als Nukleosid(t)id-Monotherapie (p&lt;0,001) und höherer kumulativer HBeAg-Serokonversion (41,7% vs. 25,8%, p=0,005); höchste Rate in Tripeltherapie (50,0%). Verträglichkeit vergleichbar, keine Unterschiede bei HCC-Inzidenz nach 5 Jahren.",
+    transfer:"Retrospektiv, aber Behandlungseffekte auf Serokonversion sind therapieübergreifend relevant."
+  },
+  {
+    journal:"Nutrients", year:"2026", pmid:"43175000",
+    author:"Yajima T et al.", pubdate:"30.11.2026",
     added:"12.12.2026",
-    title:"Nach HCV-Heilung: Diabetes und Fibrose-Score vorhersagen Zirrhose-Dekompensation",
-    sum:"Deutsche Multicenter-Kohortenstudie mit 6714 HCV-Patienten nach SVR (Virusfreigabe) mit Median 32 Monate Follow-up zu Risikofaktoren für HCC und hepatische Dekompensation.",
-    result:"De novo HCC trat in 1,7 % (Zirrhose 4,1 %, keine Zirrhose 0,6 %) auf; Dekompensation in 3 % (6,8 % vs. 1,2 %). Bei Zirrhose: Diabetes (HR 1,88, p=0,033), aMAP-Score (HR 1,10, p=0,004), Plättchen und Albumin vorhersagend. Diese Parameter erlauben Risikoschichtung nach Virusheilerfolg.",
-    transfer:"Deutsche Registry, direkt auf deutsches Versorgungssystem übertragbar"
+    title:"Komorbiditätsindex und Proteinmangel vorhersagen Hämodialysesterblichkeit",
+    sum:"Kohortenstudie mit 234 Hämodialysepatienten untersuchte, ob Liu Comorbidity Index (LCI) und einfacher Protein-Energy-Wasting-Score (simple PEW score) gemeinsam die Mortalität besser vorhersagen als einzeln.",
+    result:"Über Median 4,8 Jahre starben 109 Patienten. LCI ≥11 (ROC-optimiert) war unabhängig mit erhöhter Mortalität assoziiert (adjustiertes HR 2,04; 95% KI 1,37–3,05). Kombination (LCI ≥11 + PEW) zeigte höchstes Risiko (aHR 2,95; 95% KI 1,66–5,23). Modellfit verbesserte sich signifikant, aber Harrell's C-Index-Steigerung war grenzwertig (0,738 auf 0,760; p=0,099).",
+    transfer:"Japanische Klinikdaten, aber Komorbidität-Sterblichkeit-Beziehung ist dialyseübergreifend relevant."
   },
   {
-    journal:"BMC Pulm Med", year:"2026", pmid:"43173454",
-    author:"Arnison T et al.", pubdate:"11.12.2026",
-    added:"11.12.2026",
-    title:"Chronischer Schmerz bei COPD erhöht Sterblichkeit durch erhöhte Krankheitslast",
-    sum:"Schwedische Kohortenstudie mit 16-Jahres-Follow-up zur Prävalenz und Folgen analgetika-bedingten chronischen Schmerzes bei 1071 COPD-Patienten.",
-    result:"Chronischer Schmerz stieg von 27 % (2005) auf 38 % (2021). Schmerz war in unbereinigter Analyse mit 72 % höherer Mortalität assoziiert (HR 1,72), verlor aber nach Adjustment für Atemnot und Multimorbidität Signifikanz (adjHR 1,17, 95% KI 0,99–1,38). Dies deutet darauf hin, dass Schmerz eher die Gesamtkrankheitslast als unabhängigen Mortalitätsrisikofaktor anzeigt.",
-    transfer:"Schweden, vergleichbares Versicherungssystem, aber unterschiedliche Altersstruktur der Dialyse- und Versorgungslandschaft"
-  },
-  {
-    journal:"PLoS One", year:"2026", pmid:"43171370",
-    author:"Paudel S et al.", pubdate:"11.12.2026",
-    added:"11.12.2026",
-    title:"Industriearbeiter in Nepal: 67 % Übergewicht, 55 % rauchen - Prävention am Arbeitsplatz nötig",
-    sum:"Nepalesische Querschnittsstudie bei 311 Industriearbeitern ≥30 Jahre zur Prävalenz behavioraler und metabolischer NCD-Risikofaktoren mittels WHO-STEPS-Verfahren.",
-    result:"Rauchen 22,8 %, rauchtabak 54,7 %, Alkohol 41,8 %, unzureichend Obst/Gemüse 73,6 %, körperliche Inaktivität 48,2 %. Metabolisch: Übergewicht/Adipositas 66,2 %, erhöhter Taillen-Hüft-Ratio 80,1 %, erhöhter Blutdruck 30,5 %, erhöhte Blutzucker 6,1 %. Männliches Geschlecht assoziiert mit Tabak/Alkohol; Alter mit Tabak, Blutdruck, Blutzucker. Betriebliche Interventionen zur Lebensstiländerung und Screening erforderlich.",
-    transfer:"Nepal, niedrigerem Einkommenssetting, aber generalisierbare Erkenntnisse zu Prävention an Arbeitsplatz"
-  },
-  {
-    journal:"Nutrients", year:"2026", pmid:"43175056",
-    author:"Sabatino A et al.", pubdate:"05.12.2026",
+    journal:"Nutrients", year:"2026", pmid:"43174943",
+    author:"Dotis J et al.", pubdate:"27.11.2026",
     added:"12.12.2026",
-    title:"Ernährungstherapie bei Nierenerkrankung: individualisiert, nicht restriktiv",
-    sum:"Schwedische Narrative Review zur Medical Nutrition Therapy (MNT) bei CKD-Stadien 1-5D mit Fokus auf Protein-Energy Wasting (PEW), Nährstoffbioavailability und adaptive Ernährungsstrategien über den Krankheitsverlauf.",
-    result:"PEW häufige Komplikation durch unzureichende Nährstoffzufuhr und metabolische Störungen. Ernährungsintervention (Lebensmittel-Strategien, Supplementierung, ketoanaloga, orale Ergänzungen, intradialy­tische parenterale Ernährung) sollte an CKD-Stadium, Restfunktion und Dialyse angepasst werden. Evidenz für funktionelle und klinische Outcomes bleibt begrenzt, besonders beim Übergang zur Dialyse.",
-    transfer:"Schweden (Karolinska), ähnliche skandinavische Versorgungsstruktur mit älteren Patienten"
+    title:"Ernährungsberatung in pädiatrischer CKD: Wachstum statt nur Restriktionen",
+    sum:"Narrative Übersicht zur Ernährungsbehandlung in pädiatrischer CKD G2-G5 mit Fokus auf Lebensmittelqualität, Nährstoffbioverfügbarkeit und Wachstumsergebnisse statt bloße Restriktionen.",
+    result:"Isolierte Phosphor-, Kalium- oder Natrium-Reduktion kann Protein-, Kalzium-, Faser- und Mikronährstoffzufuhr gefährden. Mittelmeer- oder pflanzenbasierte Muster könnten adaptierbare Rahmen bieten, aber direkte pädiatrische Interventionsstudien zu Langzeitwirkung auf Wachstum und CKD-Progression fehlen. Individuelle Pläne mit wiederholter Bewertung durch Renal-Diätassistenten sind erforderlich.",
+    transfer:"Internationale Evidenz, aber Ernährungsmanagement hängt von Familienkontext ab."
   },
   {
-    journal:"Inn Med (Heidelb)", year:"2026", pmid:"42970008",
-    author:"Doricic J et al.", pubdate:"02.11.2026",
-    added:"02.11.2026",
-    title:"Nierenersatzverfahren: Wahl individualisieren, nicht am GFR-Schwellwert festmachen",
-    sum:"Deutsche Übersichtsarbeit zu klinischer Praxis und Behandlungsbeginn bei Niereninsuffizienz KDIGO G5 (&lt;15 ml/min/1,73 m²) mit etwa 80.000 Dialysepatienten in Deutschland.",
-    result:"Kein allgemeiner GFR-Schwellwert empfohlen; Entscheidung auf Symptompersistenz und Therapieresistenz gestützt. Dialysemodalität (Zentrum, Heim, Peritonealdialyse, Transplantation) sollte individualisiert erfolgen, mit Beratung zu Heimdialyseverfahren. Wichtig: Management von Komorbiditäten und frühe strukturierte Transplantations-Bewertung.",
-    transfer:"Deutsche Fachzeitschrift, direkt zur deutschen Praxis übertragbar"
+    journal:"Int J Mol Sci", year:"2026", pmid:"43176190",
+    author:"Obadic BG et al.", pubdate:"26.11.2026",
+    added:"12.12.2026",
+    title:"MYH9-Varianten erhöhen CKD-Risiko in hypertensiven afrikanischen Populationen",
+    sum:"Fall-Kontroll-Studie mit 234 südafrikanischen Hypertoniker-Patienten (120 mit CKD, 114 ohne) untersuchte Assoziationen von MYH9- und APOL1-Varianten mit CKD.",
+    result:"Nach Bonferroni-Korrektur blieb nur MYH9 rs2032487T&gt;C nominal assoziiert (C-Allel-Träger: OR 2,22; 95% KI 1,11–4,42). MYH9-E1-Haplotyp (T-G-C-C) war signifikant mit höherem CKD-Risiko assoziiert (OR 2,36; 95% KI 1,33–4,18). APOL1-Hochrisiko-Genotypen waren selten, MYH9 könnten populationsspezifische Marker sein.",
+    transfer:"Südafrika, generalisierbar für afrikanische Populationen mit Hypertonie; begrenzt für Mitteleuropa."
   },
   {
-    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43173479",
-    author:"Liu W et al.", pubdate:"28.09.2026",
-    added:"11.12.2026",
-    title:"Plasma-Proteine vorhersagen Nierenkrankheit bei Typ-2-Diabetes nur moderat besser",
-    sum:"UK-Biobank-Kohortenstudie mit 1715 Typ-2-Diabetes-Patienten ohne CKD am Baseline zu Plasma-Proteomik und Nierenerkrankungs-Risiko über 14,6 Jahre Follow-up.",
-    result:"262 Patienten entwickelten CKD; 449 Proteine waren assoziiert. Eine Protein-Risiko-Score verbesserte C-Index von 0,715 (klinisches Modell) auf 0,741, aber der Unterschied war statistisch unsicher. Die Ergebnisse deuten auf biologisch organisierte prädiktive Signaturen hin, aber die klinische Zusatznutzung bleibt begrenzt.",
-    transfer:"UK-Biobank, aber eher als Referenz; deutsche Kohortendaten würden höhere Übertragbarkeit bieten"
+    journal:"Nutrients", year:"2026", pmid:"43174875",
+    author:"Wu X et al.", pubdate:"23.11.2026",
+    added:"12.12.2026",
+    title:"Speisepläne für Hämodialysepatienten scheitern an Alltag und Familie",
+    sum:"Qualitative Studie mit 14 Hämodialysepatienten in Beijing analysierte mittels Themenanalyse Barrieren bei der Einhaltung renal-spezifischer Diätrichtlinien.",
+    result:"Sechs Kernthemen erklärten Nichtbeachtung: Geschmackspräferenzen und Lebensmittelverfügbarkeit dominierten; chinesische Familienmahlzeiten, wirtschaftliche Zwänge und unzureichendes Ernährungswissen waren strukturelle Hürden. Patienten mit höherer Selbstwirksamkeit und Krankheitsverständnis berichteten bessere Anpassung als solche, die Geschmack über Nierenschutz prioritäten.",
+    transfer:"China, aber Barrieren (Familienkontext, Wissenstransfer, Selbstwirksamkeit) sind international relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2538,7 +2547,7 @@ const ZUL_DIGA = 1;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "16.12.2026";
+const NEWS_STAND = "17.12.2026";
 const NEWS = [
   {titel:"Mikrostromtherapie bei Herzinsuffizienz: Berlin Heals startet C-MIC IV", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/mikrostromtherapie-bei-herzinsuffizienz-berlin-heals-startet-c-mic-iv/"},
   {titel:"COPD auch bei unter 50-Jährigen: Lungenverbände fordern Früherkennung", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/copd-auch-bei-unter-50-jaehrigen-lungenverbaende-fordern-frueherkennung/"},
@@ -2555,7 +2564,8 @@ const PRESSE = [
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
-  {titel:"Gezielte Lungendenervierung durch Katheterablation bei chronisch obstruktiver Lungenerkrankung", datum:"2026-11-13", url:"/bewertungsverfahren/methodenbewertung/181/", quelle:"G-BA"},
+  {titel:"Richtlinie Methoden Krankenhausbehandlung: Perkutan implantierter interatrialer Shunt zur Behandlung der Herzinsuffizienz mit reduzierter linksventrikulärer Ejektionsfraktion (LVEF ≤ 40 %)", datum:"2026-12-16", url:"/beschluesse/8023/", quelle:"G-BA"},
+  {titel:"Richtlinie Methoden vertragsärztliche Versorgung: Perkutan implantierter interatrialer Shunt zur Behandlung der Herzinsuffizienz mit reduzierter linksventrikulärer Ejektionsfraktion (LVEF ≤ 40 %)", datum:"2026-12-16", url:"/beschluesse/8022/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 
