@@ -1,5 +1,119 @@
 [
  {
+  "pmid": "43206753",
+  "journal": "BMC Gastroenterol",
+  "year": "2026",
+  "author": "Ke Y et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12876-026-05399-9",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China, Routinedaten, aber Mechanismus (Früherkennung) universell",
+  "title": "Hepatitis-B-Screening-Adhärenz senkt HCC-Tumorstadium und verhindert Fortgeschrittenes Karzinom",
+  "sum": "Chinesische Kohortenstudie mit 150 Patienten mit chronischer Hepatitis B und HCC: Kausalanalyse mittels inverse-Wahrscheinlichkeits-Gewichtung zu Effekt der Screening-Adhärenz (semiannuelle Ultraschall und AFP) auf Tumorstadium und Durchmesser.",
+  "result": "Nach Konfundier-Ausgleich: Screening-Adhärenz war unabhängiger Schutzfaktor gegen fortgeschrittenes HCC (OR 0,209; 95%-KI 0,061–0,716; p=0,013). Höhere Adhärenz korrelierte mit kleinerem Tumordurchmesser (Koeffizient -1,851; 95%-KI -3,137 bis -0,565; p=0,005). Lückenhafte Screening-Adhärenz führt zu verschlafenen diagnostischen Fenstern und fortgeschrittener Karzinomendiagnose.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199926",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Li X et al.",
+  "pubdate": "28.09.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12889-026-29631-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China und USA, Mehrfacherkrankung im Fokus, Datenlage robust in NHANES",
+  "title": "Hypertonie-Diabetes-Komorbidität potenziert Adipositas-Effekt auf Nierenerkrankung",
+  "sum": "Zwei-Kohorten-Studie (China 20.261, USA 6.434): Untersuchung, ob Hypertonie-Diabetes-Komorbidität die Assoziation zwischen Body-Roundness-Index (Adipositas-Maß) und CKD modifiziert, mit stratifizierter Analyse nach Erkrankungskombination.",
+  "result": "Höherer BRI (Q4 vs. Q1) zeigte erhöhtes CKD-Risiko in Gesamtpopulation (China OR 1,87; USA OR 2,74). Bei Hypertonie-Diabetes-Komorbidität war Assoziation am stärksten (China OR 1,98; USA OR 3,72). Bei Diabetes allein keine signifikante Assoziation (OR 0,97). Comorbidity-Muster determinieren, wie Adipositas zu Nierenschaden führt—nicht lineare Effekte.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43196208",
+  "journal": "Nephrol Ther",
+  "year": "2026",
+  "author": "Couchoud C et al.",
+  "pubdate": "01.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1684/ndt.2026.207",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare Sozialversicherung, national repräsentative Register",
+  "title": "Verhaltensauffälligkeiten bei 3% der Dialysepatienten: Jüngere mit Psychiatrie-Kontakten, Ältere mit Pflegefallstatus",
+  "sum": "Französische Registerstudie mit 44.753 Dialysepatienten: Charakterisierung der 3% (n=1.392) mit codierten Verhaltensauffälligkeiten durch Analyse ihrer Gesundheitsleistungen im nationalen Datenbanksystem SNDS im Jahr 2023.",
+  "result": "Unter 1.392 Dialysepatienten mit Verhaltensauffälligkeiten (Median-Alter 69,3 Jahre, 40,4% Frauen): 29,3% erhielten Antipsychotika. Bei jüngeren Patienten gehäuft Psychiatrie-Hospitalisierung und Suchtverhalten (Drogen/Alkohol). Bei älteren Patienten häufiger Pflegefallstatus, kognitive Störungen, Ambulanzbedarf. Pflegende und Sozialarbeiter benötigen spezialisierte Schulung.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194085",
+  "journal": "Health Qual Life Outcomes",
+  "year": "2026",
+  "author": "Jääskeläinen T et al.",
+  "pubdate": "25.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12955-026-02636-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, vergleichbare Gesundheitssysteme, populationsbasierte Daten",
+  "title": "Depression und Morbus Parkinson belasten Lebensqualität stärker als Hypertonie",
+  "sum": "Finnische Bevölkerungsstudie mit 5.022 Erwachsenen: Messung der Assoziation von 11 chronischen Erkrankungen mit Lebensqualität (EuroHIS-8), bereinigt um Bildung, Familienstand und andere Erkrankungen.",
+  "result": "Depression zeigte stärkste QoL-Reduktion (Mittel 3,32; 95%-KI 3,21–3,43), gefolgt von Morbus Parkinson (3,59; 3,45–3,82) und rheumatischen Erkrankungen (3,81; 3,70–3,90). Hypertonie, chronische Atemwegserkrankungen und Diabetes waren am häufigsten, aber mit moderater QoL-Beeinträchtigung. Psychische und funktionsbegrenzende Erkrankungen überlagern Prävalenzmuster.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43189136",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Çolak Y et al.",
+  "pubdate": "08.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.2147/COPD.S645800",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, vergleichbares Versicherungssystem, direkter Bezug zu DMPs",
+  "title": "Einfach-Inhalator-Dreifachtherapie senkt COPD-Exazerbationen und hebt Therapietreue",
+  "sum": "Dänische Kohortenstudie mit 44.883 COPD-Patienten, die erstmals triple Therapie erhielten: Vergleich von Einfach- versus Mehrfach-Inhalator-Regimen über bis zu 2 Jahre Nachbeobachtung.",
+  "result": "Einfach-Inhalator-Dreifachtherapie war überlegen: 93% vs. 78% Therapietreue nach 6 Monaten, 87% vs. 65% nach 1 Jahr, 79% vs. 49% nach 2 Jahren. Jährliche Exazerbationsrate 1,05 vs. 1,09 (adjustiert RR 0,95, 95%-KI 0,92–0,97), schwere Exazerbation 0,24 vs. 0,27 (RR 0,88, 95%-KI 0,83–0,93). Vereinfachte Inhalerregime verbessern Adhärenz nachhaltig und senken Komplikationsrisiko.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43063759",
+  "journal": "Mult Scler Relat Disord",
+  "year": "2026",
+  "author": "Suárez IG et al.",
+  "pubdate": "14.11.2026",
+  "added": "20.11.2026",
+  "doi": "10.1016/j.msard.2026.108059",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Spanien, europäisches System, Routinedaten aus Kliniken",
+  "title": "Alemtuzumab: 5-Jahres-Persistenz von 84,4% und dauerhaft supprimierte Krankheitsaktivität",
+  "sum": "Spanische multizentrische Kohortenstudie mit 263 MS-Patienten in routine-klinischer Praxis: Langzeitergebnisse von Alemtuzumab mit Fokus auf Behandlungspersistenz, Rückfallquoten und Konversion zu sekundär-progredientem MS über 5 Jahre.",
+  "result": "Jährliche Schubrate fiel von 1,10 (Jahr vor Behandlung) auf 0,05 (Jahr 5). 92,4% der Patienten frei von neuen T2-Läsionen oder Gadolinium-Enhancement im Jahr 5. Behandlungspersistenz 84,4% bei Jahr 5; nur 16,3% benötigten dritte Alemtuzumab-Gabe. Conversion zu SPMS nur bei 8% trotz langer Krankheitsdauer. Dauerhafte Kontrolle mit wenig Retreatment-Bedarf.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43182795",
   "journal": "Acta Orthop",
   "year": "2026",
