@@ -1,5 +1,80 @@
 [
  {
+  "pmid": "43209267",
+  "journal": "Schizophr Bull",
+  "year": "2026",
+  "author": "Halstead S et al.",
+  "pubdate": "27.10.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/schbul/sbaf238",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Australien (vergleichbares Versicherungssystem), Versorgungsproblem der Multimorbidität auch in Deutschland relevant",
+  "title": "Physische Multimorbidität erhöhte Sterblichkeit bei psychisch Erkrankten um 46 %",
+  "sum": "Australische Kohortenstudie an 8686 stationären Patienten (4790 mit schwerer psychischer Erkrankung) zur Assoziation systemischer physischer Multimorbidität mit Mortalität, Verweildauer und Entlassergebnis.",
+  "result": "Systemic physical multimorbidity (Erkrankungen in mehreren Organsystemen) war assoziiert mit erhöhter Mortalität (aHR 1,46, 95%-CI 1,27–1,69), verlängerter Verweildauer (aOR 1,48) und ungünstiger Entlassung (aOR 1,70). Patienten mit schwerer psychischer Erkrankung zeigten höhere Multimorbidität-Raten (aOR 1,93).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43208091",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Nielsen SB et al.",
+  "pubdate": "12.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2147/COPD.S637665",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark (europäisches Versicherungssystem), Biomarker-Strategie übertragbar auf deutsche Ambulanzen",
+  "title": "Typ-2-Entzündung markiert COPD-Exazerbationen mit Infektionshintergrund",
+  "sum": "Dänische Kohortenstudie an 87 hospitalisierten COPD-Exazerbations-Patienten zur Assoziation von Typ-2-Biomarkern (FeNO, Bluteosinophile) mit infektiösem Auslöser und klinischen Outcomes.",
+  "result": "FeNO ≥20 ppb war mit höherer Rate infektiöser Exazerbationen assoziiert (67,9 % vs. 45,8 %, p=0,05). Kombiniert erhöhtes FeNO und Bluteosinophile zeigten höchste Infektionsrate (81,8 %). Keine Assoziation mit Schweregrad oder Mortalität.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206904",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Selvaraj K et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15671-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien, vergleichbare dezentrale Versorgungsstrukturen, qualitative Befunde zur Governance übertragbar",
+  "title": "Dorfgesundheitskomitees verbesserten NCD-Screening um 42–56 % in Indien",
+  "sum": "Implementierungsstudie in Indien zur Stärkung lokaler Gesundheitskomitees (VHSNC) durch Schulung und Supervision, gemessen an Screening-, Behandlungs- und Überweisungsraten für Bluthochdruck und Diabetes.",
+  "result": "Hypertonie-Screening stieg um 42 %, Diabetes-Screening um 56,3 %. Ambulante Behandlung dieser Erkrankungen nahm um mehr als das Zehnfache zu. Intersektorale Zusammenarbeit und regelmäßige Unterstützungssupervision waren Schlüsselmechanismen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206777",
+  "journal": "BMC Nephrol",
+  "year": "2026",
+  "author": "Tabuchi M et al.",
+  "pubdate": "04.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12882-026-05567-9",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Japan (vergleichbares Dialysesystem), Befund zur Warfarin-Risiken auch für deutsche Dialysezentren relevant",
+  "title": "Warfarin bei Hämodialysepatienten erhöhte Sterblichkeit um 98 %",
+  "sum": "Kohortenstudie an 258 japanischen Dialysepatienten mit Vorhofflimmern zur Assoziation von Warfarin-Therapie mit Mortalität, Schlaganfall und Blutungsereignissen.",
+  "result": "Warfarin-Nutzer zeigten erhöhte Allmortalität (HR 1,98, 95%-CI 1,07–3,68, p=0,030), besonders wenn INR außerhalb des Zielbereichs (HR 2,10). Vaskularere Zugangsevents waren seltener bei Zielbereich-INR. Kein signifikanter Schlag­anfallschutz.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43206753",
   "journal": "BMC Gastroenterol",
   "year": "2026",
