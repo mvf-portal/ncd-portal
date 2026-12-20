@@ -19,6 +19,26 @@
   "aufgenommen": "2026-12-20"
  },
  {
+  "pmid": "43209059",
+  "journal": "Curr Cardiol Rev",
+  "year": "2026",
+  "author": "Sultanbaeva N et al.",
+  "pubdate": "2026",
+  "added": "18.12.2026",
+  "doi": "10.2174/011573403X435389251202053144",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, Wirkstoffe in Deutschland verfügbar, versorgungssystemunabhängig.",
+  "title": "SGLT2-Inhibitoren reduzierten kardiorenale Mortalität und Hospitalisierungen",
+  "sum": "Metaanalyse von 14 Studien (n=27.792) zur Wirksamkeit von Empagliflozin bei Patienten mit Herzinsuffizienz und chronischer Nierenkrankheit.",
+  "result": "Empagliflozin war mit signifikanter Reduktion kardiovaskulärer Mortalität (OR=0,76, 95%-KI 0,70–0,82), Hospitalisierungsrate (OR=0,74, 95%-KI 0,70–0,79) und CKD-Progression (OR=0,80, 95%-KI 0,74–0,87) assoziiert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43208091",
   "journal": "Int J Chron Obstruct Pulmon Dis",
   "year": "2026",
@@ -72,6 +92,24 @@
   "title": "Warfarin bei Hämodialysepatienten erhöhte Sterblichkeit um 98 %",
   "sum": "Kohortenstudie an 258 japanischen Dialysepatienten mit Vorhofflimmern zur Assoziation von Warfarin-Therapie mit Mortalität, Schlaganfall und Blutungsereignissen.",
   "result": "Warfarin-Nutzer zeigten erhöhte Allmortalität (HR 1,98, 95%-CI 1,07–3,68, p=0,030), besonders wenn INR außerhalb des Zielbereichs (HR 2,10). Vaskularere Zugangsevents waren seltener bei Zielbereich-INR. Kein signifikanter Schlag­anfallschutz.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43182407",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Sun K et al.",
+  "pubdate": "09.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.2147/COPD.S647687",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Klinikstudie mit Routinedaten, direkt übertragbar auf deutsches Versorgungssystem.",
+  "title": "COPD verschlechtert postoperative Erholung bei Pleuraempyem durch höhere Entzündung",
+  "sum": "Retrospektive Kohortenstudie an 414 deutschen Patienten mit Pleuraempyem, die untersucht, ob COPD mit präoperativen Entzündungsindizes und postoperativer Verweildauer assoziiert ist.",
+  "result": "COPD-Patienten hatten höhere präoperative Entzündungsindizes und längere postoperative Verweildauer (RMST-Differenz 4 Tage, p=0,003). Nach Adjustment für Alter, BMI und Komorbiditäten war die Assoziation abgeschwächt, Krankenhaussterblichkeit unterschied sich nicht (5,7% vs 8,3%, p=0,698).",
   "aufgenommen": "2026-12-20"
  },
  {

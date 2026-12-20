@@ -2458,9 +2458,19 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Schizophr Bull", year:"2026", pmid:"43209267",
+    author:"Halstead S et al.", pubdate:"27.10.2026",
+    added:"18.12.2026", doi:"10.1093/schbul/sbaf238",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Physische Multimorbidität erhöhte Sterblichkeit bei psychisch Erkrankten um 46 %",
+    sum:"Australische Kohortenstudie an 8686 stationären Patienten (4790 mit schwerer psychischer Erkrankung) zur Assoziation systemischer physischer Multimorbidität mit Mortalität, Verweildauer und Entlassergebnis.",
+    result:"Systemic physical multimorbidity (Erkrankungen in mehreren Organsystemen) war assoziiert mit erhöhter Mortalität (aHR 1,46, 95%-CI 1,27–1,69), verlängerter Verweildauer (aOR 1,48) und ungünstiger Entlassung (aOR 1,70). Patienten mit schwerer psychischer Erkrankung zeigten höhere Multimorbidität-Raten (aOR 1,93).",
+    transfer:"Australien (vergleichbares Versicherungssystem), Versorgungsproblem der Multimorbidität auch in Deutschland relevant"
+  },
   {
     journal:"Int J Chron Obstruct Pulmon Dis", year:"2026", pmid:"43208091",
     author:"Nielsen SB et al.", pubdate:"12.12.2026",
@@ -2470,6 +2480,16 @@ const STUDIES = [
     sum:"Dänische Kohortenstudie an 87 hospitalisierten COPD-Exazerbations-Patienten zur Assoziation von Typ-2-Biomarkern (FeNO, Bluteosinophile) mit infektiösem Auslöser und klinischen Outcomes.",
     result:"FeNO ≥20 ppb war mit höherer Rate infektiöser Exazerbationen assoziiert (67,9 % vs. 45,8 %, p=0,05). Kombiniert erhöhtes FeNO und Bluteosinophile zeigten höchste Infektionsrate (81,8 %). Keine Assoziation mit Schweregrad oder Mortalität.",
     transfer:"Dänemark (europäisches Versicherungssystem), Biomarker-Strategie übertragbar auf deutsche Ambulanzen"
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43206904",
+    author:"Selvaraj K et al.", pubdate:"26.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12913-026-15671-z",
+    pubtype:["Journal Article"], errata:[],
+    title:"Dorfgesundheitskomitees verbesserten NCD-Screening um 42–56 % in Indien",
+    sum:"Implementierungsstudie in Indien zur Stärkung lokaler Gesundheitskomitees (VHSNC) durch Schulung und Supervision, gemessen an Screening-, Behandlungs- und Überweisungsraten für Bluthochdruck und Diabetes.",
+    result:"Hypertonie-Screening stieg um 42 %, Diabetes-Screening um 56,3 %. Ambulante Behandlung dieser Erkrankungen nahm um mehr als das Zehnfache zu. Intersektorale Zusammenarbeit und regelmäßige Unterstützungssupervision waren Schlüsselmechanismen.",
+    transfer:"Indien, vergleichbare dezentrale Versorgungsstrukturen, qualitative Befunde zur Governance übertragbar"
   },
   {
     journal:"BMC Nephrol", year:"2026", pmid:"43206777",
@@ -2482,24 +2502,24 @@ const STUDIES = [
     transfer:"Japan (vergleichbares Dialysesystem), Befund zur Warfarin-Risiken auch für deutsche Dialysezentren relevant"
   },
   {
-    journal:"Schizophr Bull", year:"2026", pmid:"43209267",
-    author:"Halstead S et al.", pubdate:"27.10.2026",
-    added:"18.12.2026", doi:"10.1093/schbul/sbaf238",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Physische Multimorbidität erhöhte Sterblichkeit bei psychisch Erkrankten um 46 %",
-    sum:"Australische Kohortenstudie an 8686 stationären Patienten (4790 mit schwerer psychischer Erkrankung) zur Assoziation systemischer physischer Multimorbidität mit Mortalität, Verweildauer und Entlassergebnis.",
-    result:"Systemic physical multimorbidity (Erkrankungen in mehreren Organsystemen) war assoziiert mit erhöhter Mortalität (aHR 1,46, 95%-CI 1,27–1,69), verlängerter Verweildauer (aOR 1,48) und ungünstiger Entlassung (aOR 1,70). Patienten mit schwerer psychischer Erkrankung zeigten höhere Multimorbidität-Raten (aOR 1,93).",
-    transfer:"Australien (vergleichbares Versicherungssystem), Versorgungsproblem der Multimorbidität auch in Deutschland relevant"
+    journal:"Int J Chron Obstruct Pulmon Dis", year:"2026", pmid:"43182407",
+    author:"Sun K et al.", pubdate:"09.12.2026",
+    added:"14.12.2026", doi:"10.2147/COPD.S647687",
+    pubtype:["Journal Article"], errata:[],
+    title:"COPD verschlechtert postoperative Erholung bei Pleuraempyem durch höhere Entzündung",
+    sum:"Retrospektive Kohortenstudie an 414 deutschen Patienten mit Pleuraempyem, die untersucht, ob COPD mit präoperativen Entzündungsindizes und postoperativer Verweildauer assoziiert ist.",
+    result:"COPD-Patienten hatten höhere präoperative Entzündungsindizes und längere postoperative Verweildauer (RMST-Differenz 4 Tage, p=0,003). Nach Adjustment für Alter, BMI und Komorbiditäten war die Assoziation abgeschwächt, Krankenhaussterblichkeit unterschied sich nicht (5,7% vs 8,3%, p=0,698).",
+    transfer:"Deutsche Klinikstudie mit Routinedaten, direkt übertragbar auf deutsches Versorgungssystem."
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43206904",
-    author:"Selvaraj K et al.", pubdate:"26.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12913-026-15671-z",
-    pubtype:["Journal Article"], errata:[],
-    title:"Dorfgesundheitskomitees verbesserten NCD-Screening um 42–56 % in Indien",
-    sum:"Implementierungsstudie in Indien zur Stärkung lokaler Gesundheitskomitees (VHSNC) durch Schulung und Supervision, gemessen an Screening-, Behandlungs- und Überweisungsraten für Bluthochdruck und Diabetes.",
-    result:"Hypertonie-Screening stieg um 42 %, Diabetes-Screening um 56,3 %. Ambulante Behandlung dieser Erkrankungen nahm um mehr als das Zehnfache zu. Intersektorale Zusammenarbeit und regelmäßige Unterstützungssupervision waren Schlüsselmechanismen.",
-    transfer:"Indien, vergleichbare dezentrale Versorgungsstrukturen, qualitative Befunde zur Governance übertragbar"
+    journal:"Curr Cardiol Rev", year:"2026", pmid:"43209059",
+    author:"Sultanbaeva N et al.", pubdate:"2026",
+    added:"18.12.2026", doi:"10.2174/011573403X435389251202053144",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
+    title:"SGLT2-Inhibitoren reduzierten kardiorenale Mortalität und Hospitalisierungen",
+    sum:"Metaanalyse von 14 Studien (n=27.792) zur Wirksamkeit von Empagliflozin bei Patienten mit Herzinsuffizienz und chronischer Nierenkrankheit.",
+    result:"Empagliflozin war mit signifikanter Reduktion kardiovaskulärer Mortalität (OR=0,76, 95%-KI 0,70–0,82), Hospitalisierungsrate (OR=0,74, 95%-KI 0,70–0,79) und CKD-Progression (OR=0,80, 95%-KI 0,74–0,87) assoziiert.",
+    transfer:"Internationale Evidenz, Wirkstoffe in Deutschland verfügbar, versorgungssystemunabhängig."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2514,7 +2534,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "19.12.2026";
+const ZUL_STAND = "20.12.2026";
 const ZUL_EIGENE = 16;
 const ZUL_GUTACHTEN = 2;
 const ZUL_ZULASSUNG = 4;
