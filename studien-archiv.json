@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43210783",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Bakar Ali Z et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0364506",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Malaysia, Versorgungsstruktur mit zentralisierter Diagnostik ähnlich Deutschland, Risikoidentifikation übertragbar",
+  "title": "TKI-Therapie bei CML: Frühe Einleitung und Therapieüberwachung verbessern Überleben",
+  "sum": "Retrospektive Kohortenstudie an 389 malayischen Patienten mit CML unter TKI-Therapie zur Identifikation unabhängiger Prognosefaktoren für das 10-Jahres-Überleben.",
+  "result": "10-Jahres-Gesamtüberleben betrug 81,7% (95% CI 76,1–86,2). Vier Faktoren waren unabhängig assoziiert mit Überleben: Krankheitsprogression (AHR 8,43; p<0,001), verzögerte TKI-Einleitung (AHR 1,18 pro 100-Tage-Verzögerung; p=0,011; Medianverzögerung 30 Tage), ≥3 begleitende Medikamente (AHR 7,59; p<0,001) und Ausbleiben der major molecular response nach 24 Monaten (AHR 2,19; p=0,039). CML-bedingte Mortalität betrug 60,8% aller Todesfälle.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43210766",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Salimian MH et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0364366",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Iran, begrenzte direkte Übertragbarkeit wegen Unterschieden in Infektionskontrolle, aber Risikomarker und Erkennung prinzipiell übertragbar",
+  "title": "Sepsis bei Nierenkrankheit: Alter, Diabetes und Laktat vorhersagen Sterblichkeit",
+  "sum": "Retrospektive Kohortenstudie an 280 hospitalisierten Patienten mit CKD im Iran zur Prävalenz, Risikofaktoren und Mortalitätsprädiktoren von Sepsis.",
+  "result": "Sepsis trat bei 26,8% (75/280) der hospitalisierten CKD-Patienten auf und war mit einer etwa fünffach höheren Krankenhaussterblichkeit assoziiert (41,3% vs. 7,8%; RR 5,29; p<0,001). In explorativer multivariater Analyse waren unabhängig assoziiert: Alter >70 Jahre (OR 2,14; p=0,043), Diabetes mellitus (OR 2,62; p=0,018), Serumlaktat >2,5 mmol/L (OR 3,79; p=0,004) und Procalcitonin >2,0 ng/mL (OR 4,11; p<0,001). Diese Marker könnten Sterblichkeitsrisiko bei CKD-Patienten mit Sepsis früh identifizieren.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43208168",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Cazzola M et al.",
+  "pubdate": "12.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2147/COPD.S657347",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Zulassungen in einigen Ländern, Mechanismus und Sicherheitsprofil sind aber unabhängig vom Gesundheitssystem",
+  "title": "Inhaliertes Ambroxol könnte COPD-Patienten mit Schleimhypersekretion helfen",
+  "sum": "Narrative Übersichtsarbeit zur Rolle von inhaliertem Ambroxol bei COPD, insbesondere bei Schleimhypersekretionsphenotyp.",
+  "result": "Kleine placebokontrollierte COPD-Studie zeigte schnellere Verbesserung bei ausgewählten spirometrischen Indizes. Unkontrollierte Studie bei Patienten mit zähflüssigem Sputum zeigte zusätzliche Evidenz. Aktuelle randomisierte Studien in gemischten Populationen mit Atemwegserkrankungen demonstrierten kurzfristige Verbesserungen der Sputum-Eigenschaften, Expektoration und Husten. Klinische Evidenz unterstützt kurzfristige mukoaktive Wirksamkeit, Phase-III-Studien speziell bei COPD fehlen noch.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43205964",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Ansari S et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/bmjopen-2025-114682",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbare Primärversorgungsstruktur mit Hausarzt-Gatekeeping-Rolle wie Deutschland, aber andere Vergütung",
+  "title": "Nurse-gesteuertes Self-Management bei COPD mit Multimorbidität verbessert Lebensqualität (Studienprotokoll)",
+  "sum": "Clusterrandomisiertes Studienprotokoll an australischen Hausarztpraxen zu einer Intervention mit geschulten Praxiskrankenpflegerinnen zur Unterstützung von Patienten mit COPD und Multimorbidität.",
+  "result": "Primäres Outcome ist der COPD Assessment Test zur Messung der COPD-bezogenen Lebensqualität, gemessen nach 6 und 12 Monaten. Sekundäre Outcomes sind COPD-Exazerbationen, COPD-Wissenstest, Patient Activation Measure, Raucherstatus, Inhalationstechnik, Rehabilitation und allgemeine gesundheitsbezogene Lebensqualität. Qualitative Interviews und gesundheitsökonomische Evaluation geplant. Clusterrandomisiertes Design mit Kontrollgruppe (Standardversorgung) zur Messung der Effektivität strukturierter Self-Management-Unterstützung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43205946",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Yang S et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/bmjopen-2026-125215",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, sehr vergleichbare hausärztliche Strukturen in städtischer Versorgung wie Deutschland",
+  "title": "Patienten mit chronischen Erkrankungen berichten von besserer Versorgung in Hausarztpraxen",
+  "sum": "Querschnittsstudie an 2579 Patienten in Shanghai zum Zusammenhang zwischen chronischen Erkrankungen und wahrgenommener Qualität der Primärversorgung.",
+  "result": "Patienten mit mindestens einer chronischen Erkrankung berichteten signifikant höhere Zufriedenheit bei Kontinuität (β=0,037; p=0,044), Umfassendheit (β=0,035; p=0,019) und Familienorientierung (β=0,033; p=0,041) der Versorgung. Bei älteren Patienten (>65 Jahre) mit chronischen Erkrankungen war jedoch die Erstversorgungserreichbarkeit geringer (3,69 vs. 3,78; p=0,041). Die Unterschiede deuteten auf eine strukturelle Stärke bei Kontinuität, aber auf Zugänglichkeitslücken bei älteren Multimorbidpatienten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "42987196",
+  "journal": "Biopsychosoc Sci Med",
+  "year": "2027",
+  "author": "Dubbeldeman EM et al.",
+  "pubdate": "01.01.2027",
+  "added": "05.11.2026",
+  "doi": "10.1097/PSY.0000000000001544",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, nahezu identisches Versicherungssystem wie Deutschland, vergleichbare Versorgungsstrukturen",
+  "title": "Syndemien bei älteren Menschen: Geschlecht prägt Krankheitskombinationen mehr als nur biologisches Geschlecht",
+  "sum": "Querschnittsstudie mit verknüpften Daten von 4689 niederländischen älteren Personen ≥65 Jahren zur Rolle von Geschlecht und Geschlechtergerechtigkeit bei Syndemien und Versorgungsnutzung.",
+  "result": "Geschlechtsspezifische Kombinationen von Erkrankungen: Kardiovaskulär-Hypertonie dominierte bei Männern (11,7%), Hypertonie-Muskel-Skelett bei Frauen (13,2%). Ein Geschlechtsindex, der Rollen, Beziehungen und institutionelle Faktoren erfasste, war mit höherer Versorgungsnutzung assoziiert (bei Hypertonie-Diabetes: OR 4,74; 95% CI 1,22–19,62), während biologisches Geschlecht allein selten signifikant war. Gender-Faktoren (Pflegeverantwortung, ökonomische Muster) erklärten Versorgungsunterschiede besser als nur biologisches Geschlecht.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43209267",
   "journal": "Schizophr Bull",
   "year": "2026",
