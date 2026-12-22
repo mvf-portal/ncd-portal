@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43219194",
+  "journal": "J Hum Nutr Diet",
+  "year": "2026",
+  "author": "Ruddock N et al.",
+  "pubdate": "Dez. 2026",
+  "added": "21.12.2026",
+  "doi": "10.1111/jhn.70396",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Realdaten zu Rollenerwerbungen; Strukturen mit integrierten Versorgungsteams sind übertragbar.",
+  "title": "Dietitian-geführte Verschreibung verbesserte Patientenerlebnis bei Nierenerkrankung",
+  "sum": "Qualitative Studie mit Interviews von 16 Dialysepatienten in Großbritannien über die Erfahrung von Arzneimittelmanagement durch Diätassistenten, die auf Patienteneigenschaften wie Vertrauenswürdigkeit, Erreichbarkeit und gemeinsame Entscheidungsfindung abzielten.",
+  "result": "Patienten erlebten die Dietitian-Verschreibung als hochgradig personenzentriert. Sie hoben vier Kernmerkmale hervor: Zuverlässigkeit und Aufmerksamkeit des Diätassistenten, verständliche Kommunikation, gemeinsame Entscheidungsfindung zur Unterstützung der Autonomie und verbesserte Zugänglichkeit mit schnellerem Zugang zu Medikamentenanpassungen innerhalb der Dialyseklinik.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43212534",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "K JJ et al.",
+  "pubdate": "30.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-29676-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südasien mit Mitteleinkommen; modifizierbare Risikofaktoren übertragbar, Screeninginfrastruktur nicht.",
+  "title": "Neurologische Chronikerkrankheiten in Indien: Prävalenz 7,06%, Risikofaktoren modifizierbar",
+  "sum": "Gemeindestudies in Südindien mit 2.633 erwachsenen Teilnehmern (20 Jan.–30 Nov. 2024) zur Prävalenz nicht-übertragbarer neurologischer Erkrankungen und ihrer unabhängigen Risikofaktoren mittels logistischer Regression.",
+  "result": "Neurologische Erkrankungen in 7,06% prävalent (Schlaganfall 32,2%, Migräne 28,0%, neuropathischer Schmerz 17,7%). Unabhängige Risikofaktoren im multivariablen Modell: Arbeitslosigkeit (aOR 2,29; 95%-KI 1,28–4,11), Hypertonie (aOR 1,53; KI 1,02–2,30), Tabakkonsum (aOR 1,98; KI 1,01–3,88), Sedentarismus (aOR 5,74; KI 1,91–17,2), schlechte Schlafqualität und suboptimale Ernährung. Schützender Faktor: unverheiratet (aOR 0,35; KI 0,13–0,92).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43212502",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Zhang P et al.",
+  "pubdate": "14.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12889-026-29237-5",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China, strukturierte Versicherungsdaten; Mehrfacherkrankungsmuster international vergleichbar",
+  "title": "Mehrfacherkrankungsmuster prägen Funktionseinbußen bei älteren Menschen mit komplexen Versorgungsbedarfen",
+  "sum": "Chinesische Querschnittsanalyse von 177.807 älteren Versicherten (42.499 mit komplexen Bedarfen, 135.308 ohne) der Long-Term-Care-Versicherung Shanghai; Netzwerkanalyse zur Identifikation von Hub-Erkrankungen und deren Assoziation mit funktioneller Beeinträchtigung.",
+  "result": "Patienten mit komplexen Bedarfen zeigten Netzwerkkomplexität von 2,14 vs. 1,72 ohne komplexe Bedarfe, mit Verdauungs-, Parkinson- und Krebserkrankungen als distinkte Hub-Erkrankungen. Neurologische Erkrankungen waren in beiden Gruppen direkt mit Funktionseinbußen assoziiert; bei komplexen Bedarfen Parkinson zusätzlich pivotal. Unterschiede waren am stärksten in Altersgruppe 60–74 Jahre.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43206795",
+  "journal": "BMC Nephrol",
+  "year": "2026",
+  "author": "Lindholm B et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12882-026-05597-3",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Kohorten; vergleichbare Dialysesysteme und regulierte Medikamenten-verfügbarkeit",
+  "title": "Icodextrin bei Peritonealdialyse: Ultrafiltration und Langzeitergebnisse",
+  "sum": "Narrative Übersichtsarbeit europäischer Peritonealdialysespezialisten analysierte Studienevidenz zu Icodextrin, einem Stärkepolymer für lange Dialysepausen, hinsichtlich Ultrafiltration, kardiovaskulärer Effekte und Patientenrelevanz.",
+  "result": "Icodextrin zeigte klinisch relevante Vorteile bei längeren Dwells und Volumenmanagement, besonders bei Patienten mit Flüssigkeitsüberladung. Kleine RCTs und Beobachtungsstudien deuteten auf günstige Effekte auf linksventrikuläre Masse und Herzinsuffizienz hin; Mortalitätsreduktion war aus den Daten nicht ableitbar. Praktische Nachteile: Hautüberempfindlichkeit, kulturelle negative Peritonitis und Beeinträchtigung von Blutglukosemessgeräten.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43204836",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Riesmeyer C et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/90142",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, Aussagen direkt auf Versorgungswirklichkeit in Deutschland anwendbar",
+  "title": "Deutsche Ärzte empfehlen digitale Medien zur Chronikerverwaltung selten – Wahrnehmung von Patienten-kompetenz entscheidend",
+  "sum": "Online-Umfrage unter 203 deutschen Ärzten (von 2808 angeschriebenen) untersuchte, wie oft sie digitale Medien zum Self-Management chronischer Erkrankungen empfehlen und welche Faktoren diese Empfehlungsfrequenz beeinflussen.",
+  "result": "Ärzte empfahlen digitale Medien für Chronikerverwaltung insgesamt selten (Mittelwert 1,99 auf 5er-Skala). Websites öffentlicher Organisationen wurden mit 63,1% am häufigsten empfohlen, Social Media nur von 7,9%. Höhere wahrgenommene Nützlichkeit (β=0,34, 95%-KI 0,25–0,44) und Benutzerfreundlichkeit (β=0,41, KI 0,29–0,52) hingen mit höherer Empfehlungsfrequenz zusammen. Die Wahrnehmung geringer Digitalkompetenz von Patienten war mit niedrigerer Empfehlungsfrequenz assoziiert (β=–0,09, KI –0,15 bis –0,04).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43098844",
+  "journal": "Clin Ther",
+  "year": "2026",
+  "author": "Nurminen F et al.",
+  "pubdate": "26.11.2026",
+  "added": "26.11.2026",
+  "doi": "10.1016/j.clinthera.2026.10.012",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordeuropäisches Sozialversicherungssystem, digitale Verschreibungsregister; enge Vergleichbarkeit zu Deutschland",
+  "title": "Psychische Erkrankungen erhöhen Non-Adhärenz bei Chronikern – Therapieinitiation gefährdet",
+  "sum": "Finnische Registeranalyse von 695.628 Versicherten mit Typ-2-Diabetes, kardiovaskulären Erkrankungen oder Asthma/COPD aus 2021; Vergleich der Häufigkeit nicht eingelöster Rezepte (Primary Non-Adherence) bei Patienten mit und ohne psychische Erkrankungen nach Propensity-Score-Matching.",
+  "result": "Patienten mit psychischen Erkrankungen hatten höhere Wahrscheinlichkeit mindestens eines nicht eingelösten Rezepts (absolute Differenz +0,7 Prozentpunkte, p<0,001) als Matched-Controls ohne psychische Erkrankungen. Trotz statistischer Signifikanz war die Effektgröße klein. Die Autoren weisen darauf hin, dass auf Bevölkerungsebene Aufmerksamkeit für Behandlungsinitiation bei Patienten mit Mehrfacherkrankung notwendig ist.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43210783",
   "journal": "PLoS One",
   "year": "2026",
