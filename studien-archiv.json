@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43230238",
+  "journal": "Ups J Med Sci",
+  "year": "2026",
+  "author": "Lindberg A et al.",
+  "pubdate": "15.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.48101/ujms.v131.14698",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbares Gesundheitssystem; Aktive Fallsuche könnte Prognose verbessern.",
+  "title": "Unerkannte COPD erhöhte Sterblichkeit um 22 % in schwedischer Kohortenstudie",
+  "sum": "Schwedische Kohortenstudie (2002–2016, n=1.681) mit Spirometrie und Bronchodilation: Prävalenz undiagnostizierter COPD 76 %; Vergleich diagnostizierter vs. undiagnostizierter Airflow Obstruction bezüglich Mortalität.",
+  "result": "Kumulative Mortalität undiagnostiziert (34,5 %) vs. Kontrollen (29,3 %, p=0,022); Hazard Ratio 1,22 (95%-KI 1,03–1,44) in multivariablem Modell, verlor aber Signifikanz nach Adjustierung für Rauchen und BMI. Mit strengeren COPD-Kriterien (post-bronchodilation) blieb erhöhte Mortalität signifikant.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229198",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Mao W et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12913-026-15736-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Befund Mehrfacherkrankung + Funktionslimit = Versorgungslücke gilt universal.",
+  "title": "Mehrfacherkrankung × Funktionseinschränkung verstärkt Versorgungslücken (11.655 Ältere, China)",
+  "sum": "Cross-sectional-Analyse von 11.655 Älteren (≥60 Jahre, CLASS-Kohort 2023): Assoziation Mehrfacherkrankung mit Schwierigkeiten in Medikamentenselbstverabreichung und ungedeckten Versorgungsbedarfen in Community Healthcare.",
+  "result": "Mehrfacherkrankung: 45,6 % prävalent. Medikamentenschwierigkeiten: 4,9 %. Multimorbidität aOR 2,68 (95%-KI 2,16–3,32) für Medikamentenschwierigkeiten. Funktionseinschränkung zeigt stärkste Assoziation (aOR 16,50, 95%-KI 13,14–20,71). Bei kombiniertem Profil (Multimorbidität + Funktionslimit) höchste Wahrscheinlichkeit ungedeckter Versorgungsbedarf (aOR 2,20, 95%-KI 1,60–3,01).",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228762",
+  "journal": "NPJ Prim Care Respir Med",
+  "year": "2026",
+  "author": "Bouloukaki I et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1038/s41533-026-00588-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südeuropa; Barrieren ähnlich Deutschland – Lösungen adressieren Koordination und Praxisorganisation.",
+  "title": "Strukturelle und personale Barrieren gegen Leitlinienumsetzung in COPD-Praxis (Griechenland)",
+  "sum": "Qualitative Studie mit 10 Hausärzten in Kreta mittels semi-strukturierter Interviews: Exploration von Barrieren und Lösungsansätze für bessere Adhärenz an COPD-Leitlinien in der Primärversorgung.",
+  "result": "Zentrale Barrieren: mangelnde Leitlinienkenntnis, fehlende Zeit/Ressourcen, unzureichende organisatorische Strukturen, schlechte interprofessionelle Kommunikation. GPs forderten nutzergrechte Kurzleitlinien, Fortbildung, Organisationsverbesserungen und stärkere multiprofessionelle Zusammenarbeit.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228437",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Ferede YM et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1136/bmjopen-2026-122669",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien/Sub-Sahara; Befund zu Lifestyle und Versorgungskontinuität für Deutschland relevant.",
+  "title": "Mehrfacherkrankung bei Typ-2-Diabetes: 63,5 % betroffen, Lifestyle-Faktoren und Follow-up relevant",
+  "sum": "Multizentrische Cross-sectional-Studie in 5 äthiopischen Referenzkliniken (n=611, Typ-2-Diabetes ≥18 Jahre): Prävalenz und Risikofaktoren von concordant/discordant/combined Mehrfacherkrankung.",
+  "result": "Gesamtprävalenz Mehrfacherkrankung 63,5 %: concordant 46,1 %, discordant 3,8 %, kombiniert 13,6 %. Physische Inaktivität (aOR 2,69) und verpasste Folgetermine (aOR 1,81) mit concordanten Erkrankungen. Fehlende soziale Unterstützung (aOR 2,71) mit kombiniertem Status assoziiert. Diabetes-Dauer 5–10 Jahre aOR 2,94.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43222177",
+  "journal": "Ir Med J",
+  "year": "2026",
+  "author": "Ali H et al.",
+  "pubdate": "17.12.2026",
+  "added": "21.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Irland, europäisches Versorgungssystem; einfache Integration in Routinedialyse möglich.",
+  "title": "Physisches Training während Dialyse steigerte Muskelkraft und Aktivität um 10 %",
+  "sum": "Prospektive Interventionsstudie mit 88 Dialysepatienten in Irland: intra-dialytische Übungen (≥12 Wochen unter physiotherapeutischer Supervision) mit Messungen vor/nach.",
+  "result": "60-Sekunden Sit-to-Stand-Test: 20,3 auf 22,3 Wiederholungen (p=0,03); 30-Sekunden-Bizeps-Curl: 17 auf 19,9 (p<0,001); Duke Activity Status Index: 5,41 auf 5,97 (p<0,01). Verbesserungen bedeutsam für funktionelle Unabhängigkeit.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43219138",
+  "journal": "Ann Med",
+  "year": "2026",
+  "author": "Laitala O et al.",
+  "pubdate": "20.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1080/07853890.2026.2774668",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbare nordische Gesundheitssysteme; hohe CKD-Last auch in älteren europäischen Populationen.",
+  "title": "CKD-Prävalenz 25 %, Krankheitslast vergleichbar Diabetes (bevölkerungsattribuierbar 20,4 %)",
+  "sum": "Prospektive finnische Kohortenstudie (n=600, Alter 71,7 Jahre, 8,9 Jahre Follow-up) mit Screenig auf CKD-Stadien und Albuminurie; Mortalitätsrisiken stratifiziert nach Risikofaktoren.",
+  "result": "CKD-Prävalenz 25 %; Stadien 1–5 jeweils: 4,5 %, 12,5 %, 6,8 %, 1,0 %, 0,3 %. Fehlende Freizeitaktivität HR 2,39; Hirnschlag HR 1,92; CKD HR 1,84. Bevölkerungsattribuierbare Fraction (Mortalität): Hypertonie 32,5 %, CKD 20,4 %, Diabetes 19,4 %. Albuminurie unabhängig mit Herz- und Nicht-Herz-Mortalität assoziiert.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43226259",
   "journal": "Chron Respir Dis",
   "year": "2026",
