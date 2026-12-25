@@ -2471,68 +2471,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"NPJ Prim Care Respir Med", year:"2026", pmid:"43228762",
-    author:"Bouloukaki I et al.", pubdate:"22.12.2026",
-    added:"22.12.2026", doi:"10.1038/s41533-026-00588-1",
+    journal:"Nephrol Dial Transplant", year:"2026", pmid:"43081679",
+    author:"Mayne KJ et al.", pubdate:"23.12.2026",
+    added:"25.11.2026", doi:"10.1093/ndt/gfag214",
     pubtype:["Journal Article"], errata:[],
-    title:"Strukturelle und personale Barrieren gegen Leitlinienumsetzung in COPD-Praxis (Griechenland)",
-    sum:"Qualitative Studie mit 10 Hausärzten in Kreta mittels semi-strukturierter Interviews: Exploration von Barrieren und Lösungsansätze für bessere Adhärenz an COPD-Leitlinien in der Primärversorgung.",
-    result:"Zentrale Barrieren: mangelnde Leitlinienkenntnis, fehlende Zeit/Ressourcen, unzureichende organisatorische Strukturen, schlechte interprofessionelle Kommunikation. GPs forderten nutzergrechte Kurzleitlinien, Fortbildung, Organisationsverbesserungen und stärkere multiprofessionelle Zusammenarbeit.",
-    transfer:"Südeuropa; Barrieren ähnlich Deutschland – Lösungen adressieren Koordination und Praxisorganisation."
+    title:"ESC-Leitlinie: Kardiovaskuläre Erkrankung mit Niereninsuffizienz erfordert koordinierte Versorgung",
+    sum:"Europäische Leitlinie beschreibt Management von Patienten mit gleichzeitiger kardiovaskulärer und chronischer Nierenerkrankung mit 165 formalen Empfehlungen und Behandlungsalgorithmen.",
+    result:"Die Leitlinie hebt hervor: Nierenerkrankung modifiziert Standardansätze zur Herzerkrankungsbehandlung grundlegend; systematische Screening-Strategien sind erforderlich; prä-Transplantations-Kardio-Assessment und Vermeidung kontrastinduzierter Nierenschädigung ohne Verzögerung von Verfahren sind zentral. Koordination zwischen Kardiologie und Nephrologie ist essentiell.",
+    transfer:"Europa (ESC/ERA), deutsches Versicherungssystem vergleichbar, gilt für DACH"
   },
   {
-    journal:"BMJ Open", year:"2026", pmid:"43228437",
-    author:"Ferede YM et al.", pubdate:"21.12.2026",
-    added:"22.12.2026", doi:"10.1136/bmjopen-2026-122669",
+    journal:"J Med Internet Res", year:"2026", pmid:"43233371",
+    author:"Hestevik C et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.2196/105335",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Remote Patient Monitoring in Chronikversorgung scheitert ohne Workflow-Integration und Rollenklarheit",
+    sum:"Qualitative Metaanalyse von 16 Studien mit ~250 Patienten und 165 Fachpersonen analysierte nach CFIR-Rahmenwerk, welche Faktoren erfolgreiche Implementierung von RPM bei chronischen Erkrankungen (Herzinsuffizienz, CKD, COPD u.a.) bestimmen.",
+    result:"RPM-Erfolg hängt nicht primär von Technologie ab, sondern von: Workflow-Integration und Organisationsredesign; klarer Rollenverteilung zwischen Patienten und Personal; stabiler Finanzierung; digitaler Kompetenz; lokaler Adaptation; früher Stakeholder-Einbindung. Patienten berichten von erhöhter Sicherheit, aber auch Belastung; Barrieren sind fragmentierte Systeme und fehlende Interoperabilität.",
+    transfer:"Nordamerika/Europa/Asien, Synthese internationaler Erfahrung mit Versorgungsstrukturen ähnlich Deutschland"
+  },
+  {
+    journal:"Int J Chron Obstruct Pulmon Dis", year:"2026", pmid:"43236658",
+    author:"Zeng ZR et al.", pubdate:"19.12.2026",
+    added:"24.12.2026", doi:"10.2147/COPD.S664351",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Lymphozyt-Albumin-Neutrophil-Ratio sagt Krankenhausaufnahme bei COPD-Exazerbationen voraus",
+    sum:"In 254 Patienten mit akuter COPD-Exazerbation wurde untersucht, ob das Lymphozyt-Albumin-Neutrophil-Ratio (LANR) Aufnahmen auf Intensivstationen oder Todesfälle vorhersagt.",
+    result:"Niedriges LANR war mit dem Zieloutcome (ICU-Aufnahme oder Tod) assoziiert; die Fläche unter der ROC-Kurve betrug 0,893 für LANR. Ein Verdoppeln des LANR war mit 66% niedrigerer Wahrscheinlichkeit für das Ereignis verbunden (adjustiertes OR 0,34, 95%-KI 0,21–0,54). Das Modell mit LANR erreichte eine AUC von 0,962.",
+    transfer:"China, prospektive Klinikdaten, vergleichbar mit deutschen Routineaufzeichnungen"
+  },
+  {
+    journal:"Int J Chron Obstruct Pulmon Dis", year:"2026", pmid:"43236653",
+    author:"Naycı S et al.", pubdate:"19.12.2026",
+    added:"24.12.2026", doi:"10.2147/COPD.S650347",
     pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Mehrfacherkrankung bei Typ-2-Diabetes: 63,5 % betroffen, Lifestyle-Faktoren und Follow-up relevant",
-    sum:"Multizentrische Cross-sectional-Studie in 5 äthiopischen Referenzkliniken (n=611, Typ-2-Diabetes ≥18 Jahre): Prävalenz und Risikofaktoren von concordant/discordant/combined Mehrfacherkrankung.",
-    result:"Gesamtprävalenz Mehrfacherkrankung 63,5 %: concordant 46,1 %, discordant 3,8 %, kombiniert 13,6 %. Physische Inaktivität (aOR 2,69) und verpasste Folgetermine (aOR 1,81) mit concordanten Erkrankungen. Fehlende soziale Unterstützung (aOR 2,71) mit kombiniertem Status assoziiert. Diabetes-Dauer 5–10 Jahre aOR 2,94.",
-    transfer:"Äthiopien/Sub-Sahara; Befund zu Lifestyle und Versorgungskontinuität für Deutschland relevant."
+    title:"Polypharmie bei COPD verdoppelt Exazerbationen und Hospitalisierungen",
+    sum:"Türkische Multicenter-Studie bei 943 COPD-Patienten untersuchte Häufigkeit und Folgen von Polypharmie (≥5 Medikamente) für klinische Outcomes und Arzneisicherheit.",
+    result:"43,8% hatten Polypharmie; diese war assoziiert mit erhöhten Exazerbationen (adjustiertes IRR 1,27, p=0,015) und Krankenhausaufnahmen (adjustiertes OR 1,72, p=0,004). 82% mit Polypharmie hatten klinisch relevante Arzneimittelinteraktionen; jedes zusätzliche Medikament erhöhte das Risiko (adjustiertes OR 1,85 pro Medikament).",
+    transfer:"Türkei, vergleichbare ambulante Versorgungsstruktur, Mehrfacherkrankung typisch"
   },
   {
-    journal:"Ann Med", year:"2026", pmid:"43219138",
-    author:"Laitala O et al.", pubdate:"20.12.2026",
-    added:"21.12.2026", doi:"10.1080/07853890.2026.2774668",
-    pubtype:["Journal Article"], errata:[],
-    title:"CKD-Prävalenz 25 %, Krankheitslast vergleichbar Diabetes (bevölkerungsattribuierbar 20,4 %)",
-    sum:"Prospektive finnische Kohortenstudie (n=600, Alter 71,7 Jahre, 8,9 Jahre Follow-up) mit Screenig auf CKD-Stadien und Albuminurie; Mortalitätsrisiken stratifiziert nach Risikofaktoren.",
-    result:"CKD-Prävalenz 25 %; Stadien 1–5 jeweils: 4,5 %, 12,5 %, 6,8 %, 1,0 %, 0,3 %. Fehlende Freizeitaktivität HR 2,39; Hirnschlag HR 1,92; CKD HR 1,84. Bevölkerungsattribuierbare Fraction (Mortalität): Hypertonie 32,5 %, CKD 20,4 %, Diabetes 19,4 %. Albuminurie unabhängig mit Herz- und Nicht-Herz-Mortalität assoziiert.",
-    transfer:"Finnland, vergleichbare nordische Gesundheitssysteme; hohe CKD-Last auch in älteren europäischen Populationen."
+    journal:"BMC Pulm Med", year:"2026", pmid:"43235336",
+    author:"Yuan S et al.", pubdate:"04.11.2026",
+    added:"23.12.2026", doi:"10.1186/s12890-026-04941-5",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis", "Comparative Study"], errata:[],
+    title:"Neutrophil-Lymphozyten-Ratio unterscheidet Asthma-COPD-Overlap von isolierter COPD",
+    sum:"Systematische Metaanalyse von 5 Studien (162 ACO, 592 reine COPD) verglich Entzündungsmarker zwischen Asthma-COPD-Overlap und reiner COPD zur diagnostischen Differenzierung.",
+    result:"Neutrophil-Lymphozyten-Ratio (NLR) war in stabiler Phase signifikant niedriger bei ACO als COPD (standardisierte Mitteldifferenz -0,36, 95%-KI -0,61 bis -0,12, p=0,004; I²=45%). Platelet-Lymphozyten-Ratio war inklusiv (SMD -0,05, p=0,74). Vorhersage-Intervalle einschließlich Null, daher diagnostische Schwelle nicht etabliert.",
+    transfer:"Internationale Synthese, aber ACO-Definition stark variabel, Übertragbarkeit begrenzt"
   },
   {
-    journal:"Ir Med J", year:"2026", pmid:"43222177",
-    author:"Ali H et al.", pubdate:"17.12.2026",
-    added:"21.12.2026", doi:"",
+    journal:"BMC Public Health", year:"2026", pmid:"43235132",
+    author:"Chen H et al.", pubdate:"06.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12889-026-29751-6",
     pubtype:["Journal Article"], errata:[],
-    title:"Physisches Training während Dialyse steigerte Muskelkraft und Aktivität um 10 %",
-    sum:"Prospektive Interventionsstudie mit 88 Dialysepatienten in Irland: intra-dialytische Übungen (≥12 Wochen unter physiotherapeutischer Supervision) mit Messungen vor/nach.",
-    result:"60-Sekunden Sit-to-Stand-Test: 20,3 auf 22,3 Wiederholungen (p=0,03); 30-Sekunden-Bizeps-Curl: 17 auf 19,9 (p&lt;0,001); Duke Activity Status Index: 5,41 auf 5,97 (p&lt;0,01). Verbesserungen bedeutsam für funktionelle Unabhängigkeit.",
-    transfer:"Irland, europäisches Versorgungssystem; einfache Integration in Routinedialyse möglich."
+    title:"Wohnumfeld-Qualität senkt kardio-metabole Mehrfacherkrankung um 49%",
+    sum:"Chinesische Kohortenstudie (CHARLS, n=6.330, 7 Jahre Nachbeobachtung) untersuchte, ob multidimensionale Wohnumfeld-Qualität (LEQ-Index mit Ausstattung, Versorgung, Hygiene) die Neudiagnose kardio-metaboler Mehrfacherkrankung vorhersagt.",
+    result:"482 Fälle (7,6%) kardio-metaboler Mehrfacherkrankung entwickelten sich. Niedriges Wohnumfeld-Risiko reduzierte Hazard um 49% (HR 0,51, 95%-KI 0,37–0,72, p&lt;0,001) gegenüber hohem Risiko. Wohnen in Mehrgeschoss-Häusern (HR 0,56) und Zugang zu Trinkwasser (HR 0,75) waren protektiv.",
+    transfer:"China, sozialstrukturelle Determinanten, aber umweltbezogene Prävention universal relevant"
   },
   {
-    journal:"Ups J Med Sci", year:"2026", pmid:"43230238",
-    author:"Lindberg A et al.", pubdate:"15.12.2026",
-    added:"23.12.2026", doi:"10.48101/ujms.v131.14698",
+    journal:"Lipids Health Dis", year:"2026", pmid:"43235407",
+    author:"Guo W et al.", pubdate:"03.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12944-026-03072-4",
     pubtype:["Journal Article"], errata:[],
-    title:"Unerkannte COPD erhöhte Sterblichkeit um 22 % in schwedischer Kohortenstudie",
-    sum:"Schwedische Kohortenstudie (2002–2016, n=1.681) mit Spirometrie und Bronchodilation: Prävalenz undiagnostizierter COPD 76 %; Vergleich diagnostizierter vs. undiagnostizierter Airflow Obstruction bezüglich Mortalität.",
-    result:"Kumulative Mortalität undiagnostiziert (34,5 %) vs. Kontrollen (29,3 %, p=0,022); Hazard Ratio 1,22 (95%-KI 1,03–1,44) in multivariablem Modell, verlor aber Signifikanz nach Adjustierung für Rauchen und BMI. Mit strengeren COPD-Kriterien (post-bronchodilation) blieb erhöhte Mortalität signifikant.",
-    transfer:"Schweden, vergleichbares Gesundheitssystem; Aktive Fallsuche könnte Prognose verbessern."
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43229198",
-    author:"Mao W et al.", pubdate:"01.10.2026",
-    added:"22.12.2026", doi:"10.1186/s12913-026-15736-z",
-    pubtype:["Journal Article"], errata:[],
-    title:"Mehrfacherkrankung × Funktionseinschränkung verstärkt Versorgungslücken (11.655 Ältere, China)",
-    sum:"Cross-sectional-Analyse von 11.655 Älteren (≥60 Jahre, CLASS-Kohort 2023): Assoziation Mehrfacherkrankung mit Schwierigkeiten in Medikamentenselbstverabreichung und ungedeckten Versorgungsbedarfen in Community Healthcare.",
-    result:"Mehrfacherkrankung: 45,6 % prävalent. Medikamentenschwierigkeiten: 4,9 %. Multimorbidität aOR 2,68 (95%-KI 2,16–3,32) für Medikamentenschwierigkeiten. Funktionseinschränkung zeigt stärkste Assoziation (aOR 16,50, 95%-KI 13,14–20,71). Bei kombiniertem Profil (Multimorbidität + Funktionslimit) höchste Wahrscheinlichkeit ungedeckter Versorgungsbedarf (aOR 2,20, 95%-KI 1,60–3,01).",
-    transfer:"China, aber Befund Mehrfacherkrankung + Funktionslimit = Versorgungslücke gilt universal."
+    title:"Kumulative metabolische Belastung verdoppelt Risiko für kardio-metabole Mehrfacherkrankung",
+    sum:"Chinesische und britische Kohortenstudien (CHARLS n=5.355, ELSA n=2.096) untersuchten, ob kumulatives Cholesterol-HDL-Glukose-Profil (CHG) mit kumulative Adipositas-Indizes kombiniert das Entstehen und Fortschreiten von Mehrfacherkrankung vorhersagt.",
+    result:"In 5-7 Jahren traten 433 (8,1%) und 85 (4,1%) Fälle kardio-metaboler Mehrfacherkrankung auf. Kumulatives CHG-Waist-Height-Ratio (CuCHG-WHtR) zeigte stärkste Assoziation mit Inzidenz (HR=1,68, 95%-KI 1,52–1,85); CuCHG-CVAI zeigte prominenteste Assoziation mit Progression (32–39% erhöhtes Progressionsrisiko). RSF-Modell erreichte 5-Jahres-AUC von 0,811.",
+    transfer:"China und England, kohortale Längsschnittmethodik, Mehrfacherkrankung als Regelfall"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2543,7 +2553,7 @@ const RADAR_STAND = "24.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ncd";
 const RADAR_EIGENES = 7;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2026-12-31", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2557,7 +2567,7 @@ const ZUL_DIGA = 1;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "24.12.2026";
+const NEWS_STAND = "25.12.2026";
 const NEWS = [
   {titel:"Mikrostromtherapie bei Herzinsuffizienz: Berlin Heals startet C-MIC IV", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/mikrostromtherapie-bei-herzinsuffizienz-berlin-heals-startet-c-mic-iv/"},
   {titel:"COPD auch bei unter 50-Jährigen: Lungenverbände fordern Früherkennung", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/copd-auch-bei-unter-50-jaehrigen-lungenverbaende-fordern-frueherkennung/"},

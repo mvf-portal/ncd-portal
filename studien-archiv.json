@@ -1,5 +1,137 @@
 [
  {
+  "pmid": "43236658",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Zeng ZR et al.",
+  "pubdate": "19.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2147/COPD.S664351",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China, prospektive Klinikdaten, vergleichbar mit deutschen Routineaufzeichnungen",
+  "title": "Lymphozyt-Albumin-Neutrophil-Ratio sagt Krankenhausaufnahme bei COPD-Exazerbationen voraus",
+  "sum": "In 254 Patienten mit akuter COPD-Exazerbation wurde untersucht, ob das Lymphozyt-Albumin-Neutrophil-Ratio (LANR) Aufnahmen auf Intensivstationen oder Todesfälle vorhersagt.",
+  "result": "Niedriges LANR war mit dem Zieloutcome (ICU-Aufnahme oder Tod) assoziiert; die Fläche unter der ROC-Kurve betrug 0,893 für LANR. Ein Verdoppeln des LANR war mit 66% niedrigerer Wahrscheinlichkeit für das Ereignis verbunden (adjustiertes OR 0,34, 95%-KI 0,21–0,54). Das Modell mit LANR erreichte eine AUC von 0,962.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43236653",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Naycı S et al.",
+  "pubdate": "19.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2147/COPD.S650347",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Türkei, vergleichbare ambulante Versorgungsstruktur, Mehrfacherkrankung typisch",
+  "title": "Polypharmie bei COPD verdoppelt Exazerbationen und Hospitalisierungen",
+  "sum": "Türkische Multicenter-Studie bei 943 COPD-Patienten untersuchte Häufigkeit und Folgen von Polypharmie (≥5 Medikamente) für klinische Outcomes und Arzneisicherheit.",
+  "result": "43,8% hatten Polypharmie; diese war assoziiert mit erhöhten Exazerbationen (adjustiertes IRR 1,27, p=0,015) und Krankenhausaufnahmen (adjustiertes OR 1,72, p=0,004). 82% mit Polypharmie hatten klinisch relevante Arzneimittelinteraktionen; jedes zusätzliche Medikament erhöhte das Risiko (adjustiertes OR 1,85 pro Medikament).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235407",
+  "journal": "Lipids Health Dis",
+  "year": "2026",
+  "author": "Guo W et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12944-026-03072-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China und England, kohortale Längsschnittmethodik, Mehrfacherkrankung als Regelfall",
+  "title": "Kumulative metabolische Belastung verdoppelt Risiko für kardio-metabole Mehrfacherkrankung",
+  "sum": "Chinesische und britische Kohortenstudien (CHARLS n=5.355, ELSA n=2.096) untersuchten, ob kumulatives Cholesterol-HDL-Glukose-Profil (CHG) mit kumulative Adipositas-Indizes kombiniert das Entstehen und Fortschreiten von Mehrfacherkrankung vorhersagt.",
+  "result": "In 5-7 Jahren traten 433 (8,1%) und 85 (4,1%) Fälle kardio-metaboler Mehrfacherkrankung auf. Kumulatives CHG-Waist-Height-Ratio (CuCHG-WHtR) zeigte stärkste Assoziation mit Inzidenz (HR=1,68, 95%-KI 1,52–1,85); CuCHG-CVAI zeigte prominenteste Assoziation mit Progression (32–39% erhöhtes Progressionsrisiko). RSF-Modell erreichte 5-Jahres-AUC von 0,811.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235336",
+  "journal": "BMC Pulm Med",
+  "year": "2026",
+  "author": "Yuan S et al.",
+  "pubdate": "04.11.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12890-026-04941-5",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Internationale Synthese, aber ACO-Definition stark variabel, Übertragbarkeit begrenzt",
+  "title": "Neutrophil-Lymphozyten-Ratio unterscheidet Asthma-COPD-Overlap von isolierter COPD",
+  "sum": "Systematische Metaanalyse von 5 Studien (162 ACO, 592 reine COPD) verglich Entzündungsmarker zwischen Asthma-COPD-Overlap und reiner COPD zur diagnostischen Differenzierung.",
+  "result": "Neutrophil-Lymphozyten-Ratio (NLR) war in stabiler Phase signifikant niedriger bei ACO als COPD (standardisierte Mitteldifferenz -0,36, 95%-KI -0,61 bis -0,12, p=0,004; I²=45%). Platelet-Lymphozyten-Ratio war inklusiv (SMD -0,05, p=0,74). Vorhersage-Intervalle einschließlich Null, daher diagnostische Schwelle nicht etabliert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235132",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Chen H et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12889-026-29751-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, sozialstrukturelle Determinanten, aber umweltbezogene Prävention universal relevant",
+  "title": "Wohnumfeld-Qualität senkt kardio-metabole Mehrfacherkrankung um 49%",
+  "sum": "Chinesische Kohortenstudie (CHARLS, n=6.330, 7 Jahre Nachbeobachtung) untersuchte, ob multidimensionale Wohnumfeld-Qualität (LEQ-Index mit Ausstattung, Versorgung, Hygiene) die Neudiagnose kardio-metaboler Mehrfacherkrankung vorhersagt.",
+  "result": "482 Fälle (7,6%) kardio-metaboler Mehrfacherkrankung entwickelten sich. Niedriges Wohnumfeld-Risiko reduzierte Hazard um 49% (HR 0,51, 95%-KI 0,37–0,72, p<0,001) gegenüber hohem Risiko. Wohnen in Mehrgeschoss-Häusern (HR 0,56) und Zugang zu Trinkwasser (HR 0,75) waren protektiv.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233371",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Hestevik C et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/105335",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika/Europa/Asien, Synthese internationaler Erfahrung mit Versorgungsstrukturen ähnlich Deutschland",
+  "title": "Remote Patient Monitoring in Chronikversorgung scheitert ohne Workflow-Integration und Rollenklarheit",
+  "sum": "Qualitative Metaanalyse von 16 Studien mit ~250 Patienten und 165 Fachpersonen analysierte nach CFIR-Rahmenwerk, welche Faktoren erfolgreiche Implementierung von RPM bei chronischen Erkrankungen (Herzinsuffizienz, CKD, COPD u.a.) bestimmen.",
+  "result": "RPM-Erfolg hängt nicht primär von Technologie ab, sondern von: Workflow-Integration und Organisationsredesign; klarer Rollenverteilung zwischen Patienten und Personal; stabiler Finanzierung; digitaler Kompetenz; lokaler Adaptation; früher Stakeholder-Einbindung. Patienten berichten von erhöhter Sicherheit, aber auch Belastung; Barrieren sind fragmentierte Systeme und fehlende Interoperabilität.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43081679",
+  "journal": "Nephrol Dial Transplant",
+  "year": "2026",
+  "author": "Mayne KJ et al.",
+  "pubdate": "23.12.2026",
+  "added": "25.11.2026",
+  "doi": "10.1093/ndt/gfag214",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europa (ESC/ERA), deutsches Versicherungssystem vergleichbar, gilt für DACH",
+  "title": "ESC-Leitlinie: Kardiovaskuläre Erkrankung mit Niereninsuffizienz erfordert koordinierte Versorgung",
+  "sum": "Europäische Leitlinie beschreibt Management von Patienten mit gleichzeitiger kardiovaskulärer und chronischer Nierenerkrankung mit 165 formalen Empfehlungen und Behandlungsalgorithmen.",
+  "result": "Die Leitlinie hebt hervor: Nierenerkrankung modifiziert Standardansätze zur Herzerkrankungsbehandlung grundlegend; systematische Screening-Strategien sind erforderlich; prä-Transplantations-Kardio-Assessment und Vermeidung kontrastinduzierter Nierenschädigung ohne Verzögerung von Verfahren sind zentral. Koordination zwischen Kardiologie und Nephrologie ist essentiell.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43230238",
   "journal": "Ups J Med Sci",
   "year": "2026",
