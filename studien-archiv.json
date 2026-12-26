@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43240940",
+  "journal": "J Immunother Cancer",
+  "year": "2026",
+  "author": "Mistry K et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/jitc-2026-016432",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten, aber CKD-Toxizität ist systemunabhängig; Transfer an Koordinationsmangel deutscher Versorgung geknüpft.",
+  "title": "Immune-Checkpoint-Inhibitoren erhöhen progressives CKD-Risiko auf 15–19 %, aber nur 20 % erhalten Nephrologiefolge",
+  "sum": "Retrospektive Kohortenstudie von 25.397 Krebspatienten mit Immuntherapie 2010–2024; progressive CKD als Composite (Inzidenz-CKD mit >25 % eGFR-Abfall, CKD-Progression oder ESRD) untersucht.",
+  "result": "Progressive CKD trat bei 15 % nach 5 Jahren und 19 % nach 10 Jahren auf; vs. Kontrollen mit Melanom in situ erhöht (HR 1,64, 95%-CI 1,00–2,69, p=0,048). 59 % der Progressive-CKD-Fälle ohne vorheriges akutes Nierenschaden. Von 256 Patienten mit progressivem CKD und ≥5-Jahren Überleben nur 20 % unter nephrologischer Kontinuität; <50 % erreichten Blutdruckziele oder erhielten renoprotek Medikamente. Erhebliche Versorgungslücke in der Nephrologieanbindung.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43237478",
+  "journal": "Acute Med",
+  "year": "2026",
+  "author": "Abid S et al.",
+  "pubdate": "2026",
+  "added": "24.12.2026",
+  "doi": "10.52964/AMJA.1035",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Britische Kliniken, aber Versorgungsergebnis NIV-Patienten übertragbar auf deutsches System.",
+  "title": "COPD nach NIV: 72 % 2-Jahres-Mortalität unabhängig von CO₂-Niveau – Prognose gering",
+  "sum": "Retrospektive Kohortenstudie von 322 COPD-Patienten mit erstmaliger NIV wegen akuter hyperkapnischer Ateminsuffizienz 2017–2019 (Birmingham); Mortalitätsassoziationen mit präNIV-pCO₂-Niveau untersucht.",
+  "result": "Mortalität 49 % (n=158) nach 1 Jahr, 72 % (n=232) nach 2 Jahren. Gruppe pCO₂<10: 1-Jahres-Mortalität 50,3 %, 2-Jahres 70,8 %; Gruppe pCO₂≥10: 1-Jahres 47,7 %, 2-Jahres 73,5 %; log-rank p=0,56. Nach Adjustierung für Alter und Geschlecht: präNIV-pCO₂ nicht signifikant mit Mortalitätszeit assoziiert (HR 1,045, 95%-CI 0,991–1,102, p=0,105). pCO₂-Niveaus sind kein Mortalitätsprädiktor in dieser Kohorte.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235317",
+  "journal": "BMC Pulm Med",
+  "year": "2026",
+  "author": "Gökçe EÜ et al.",
+  "pubdate": "19.11.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12890-026-04938-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkische Daten, aber psychosoziale COPD-Determinanten übertragbar auf deutsches Health-Belief-Modell.",
+  "title": "Dyspnoe und Klimaangst beeinflussen COPD-Lebensqualität unabhängig: 72,3 % Varianzaufklärung",
+  "sum": "Querschnittstudie mit 230 COPD-Patienten zur Prüfung von Assoziationen zwischen Dyspnoe (Dyspnea-12), Klimaangst (Hogg Eco-Anxiety Scale) und COPD-spezifischer Lebensqualität (VQ11).",
+  "result": "Mittlere Dyspnoe-Score 21,43±9,81, Klimaangst 10,25±5,30, VQ11 28,50±8,47. VQ11 korrelierte mit Dyspnoe (r=0,791, p<0,001) und Klimaangst (r=0,321, p<0,001). Hierarchisches Regressionsmodell erklärte 72,3 % der Varianz (R²=0,723, p<0,001). Dyspnoe stärkste Assoziation (β=0,770, p<0,001), Klimaangst zusätzlich signifikant (β=0,181, p<0,001), erklärte weitere 2,1 % Varianz. Psychosoziale Faktoren beeinflussen Symptomwahrnehmung erheblich.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43188883",
+  "journal": "Khirurgiia (Mosk)",
+  "year": "2026",
+  "author": "Kirakosyan DS et al.",
+  "pubdate": "2026",
+  "added": "15.12.2026",
+  "doi": "10.17116/hirurgia202612117",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "Russisches Zentrum, aber Versorgungsergebnisse (Komplikationen, Heilung) sind unabhängig von Gesundheitssystem übertragbar.",
+  "title": "Kombinierte Drainage reduzierte Pankreaspseudozystenkomplikationen von 30 auf 15 %",
+  "sum": "Vergleich dreier minimalinvasiver Techniken (kombiniert, endoskopisch, perkutan) bei 271 Patienten mit Pseudozysten bei chronischer Pankreatitis.",
+  "result": "Kombinierte Behandlung erreichte 6-Monats-Erfolg bei 94,1 %, endoskopisch bei 85,9 %, perkutan bei 77,1 % (p=0,008). Pankreastische bei kombiniertem Zugang 5,9 % vs. perkutan 18,6 % (p=0,012); Fistelschluss median 21 vs. 48 Tage (p<0,001). Die kombinierte Methode reduziert Komplikationen, nicht zuletzt durch gleichzeitige Dekompression des Pankreasgangs.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43188878",
+  "journal": "J Hum Nutr Diet",
+  "year": "2026",
+  "author": "Gardiner C et al.",
+  "pubdate": "Dez. 2026",
+  "added": "15.12.2026",
+  "doi": "10.1111/jhn.70387",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-NHS-Daten, aber Befunde zur Dokumentationsstandardisierung übertragbar auf deutsches dokumentationsbasiertes DMP-System.",
+  "title": "Standardisierte Ernährungsdiagnosen in der CKD-Versorgung: unzureichende Reliabilität erfordert Schulung",
+  "sum": "15 Nephrologen bewerteten Fallszenarien zu chronischer Nierenkrankheit (Stadium 3–5) mit vordefiniertem Vokabular zur Identifikation von Ernährungsproblemen und Zieloutcomes; Inter- und Intra-Rater-Reliabilität wurden geprüft.",
+  "result": "Unakzeptable Inter-Rater-Reliabilität für Ernährungsprobleme und Zieloutcomes, unabhängig von Fallkomplexität. Moderate Intra-Rater-Reliabilität für Probleme, geringe für Outcomes. 77 % der Diätassistenten befürworteten das System; Medianzeit 5 Minuten für Diagnose, 2,5–5 Minuten für Outcomes. Education, Training und klare Beschreibungen könnten die Reliabilität verbessern.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43164167",
+  "journal": "Laeknabladid",
+  "year": "2026",
+  "author": "Johannsdottir AT et al.",
+  "pubdate": "2026",
+  "added": "10.12.2026",
+  "doi": "10.17992/lbl.2026.12.924",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Island, vergleichbare europäische Gesundheitssysteme; Inzidenz und Outcomes übertragbar.",
+  "title": "Chronische Pankreatitis in Island: 22 % ohne vorherige akute Pankreatitis, 28 % 5-Jahres-Mortalität",
+  "sum": "Retrospektive Kohortenstudie von 36 Patienten mit chronischer Pankreatitis im Großraum Reykjavík 2016–2024, diagnostiziert nach M-ANNHEIM-Kriterien.",
+  "result": "Jährliche Inzidenz 1,8 pro 100.000 Einwohner. Medianalter 61 Jahre, 69 % männlich, Alkohol als Ursache 72 %. Bemerkenswertes Ergebnis: 22 % (8/36) ohne vorherige akute Pankreatitis. 69 % entwickelten Pseudozysten, 22 % Diabetes mellitus, 36 % exokrine Insuffizienz, 2 (6 %) Pankreaskrebs. 10 Patienten (28 %) starben, 60 % krankheitsbedingt; 5-Jahres-Überlebenrate 67 %.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43236658",
   "journal": "Int J Chron Obstruct Pulmon Dis",
   "year": "2026",
