@@ -1,7 +1,7 @@
 # NCD/Chronische Krankheiten · Rechercheportal
 
-Ein Rechercheportal zum Themenfeld **NCD/Chronische Krankheiten**: 101 Datenbanken in 11 Rubriken,
-davon 41 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
+Ein Rechercheportal zum Themenfeld **NCD/Chronische Krankheiten**: 122 Datenbanken in 12 Rubriken,
+davon 48 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
 deutschen Zusammenfassungen.
 
 Ein Angebot von **Monitor Versorgungsforschung** (eRelation AG – Content in Health, Bonn).
@@ -17,9 +17,9 @@ dort indexiert sind (154 Begriffe).
 
 | | |
 |---|---|
-| Datenbanken | 101 in 11 Rubriken |
-| Live-Suche | 41 |
-| Portal (feste URL) | 43 |
+| Datenbanken | 122 in 12 Rubriken |
+| Live-Suche | 48 |
+| Portal (feste URL) | 69 |
 | Lizenz nötig | 5 |
 | Suchglossar | 154 Begriffe |
 | Studienauswahl | täglich 6 Uhr aus PubMed, KI-kuratiert |

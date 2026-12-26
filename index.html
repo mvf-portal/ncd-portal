@@ -2334,9 +2334,11 @@ const CATS = [
    hinweis:"Vier Risikofaktoren — Rauchen, Alkohol, Ernährung, Bewegungsmangel — erklären einen großen Teil der chronischen Krankheitslast. Diese Rubrik sammelt, was gegen sie wirkt, von der Einzelberatung bis zur Verhältnisprävention."},
   {id:"postcovid", h:265, num:"08", name:"Post-COVID, Long COVID & ME/CFS",
    hinweis:"Eine chronische Erkrankung, die aus einer Infektion entsteht — und ein Feld, in dem die Versorgungsfragen dieses Hubs besonders scharf gestellt sind: Wer stellt die Diagnose, wer koordiniert, wer bezahlt die Rehabilitation? Diese Rubrik bündelt Leitlinie, Anlaufstellen, Forschungsnetze und die Verbände der Betroffenen, für Long COVID und das verwandte ME/CFS."},
-  {id:"openaccess", h:150, num:"09", name:"Open Access & Discovery"},
-  {id:"register", h:212, num:"10", name:"Studienregister & Preprints"},
-  {id:"volltext", h:100, num:"11", name:"Volltext beschaffen"},
+  {id:"atemwege", h:185, num:"09", name:"Chronische Atemwegserkrankungen",
+   hinweis:"Asthma und COPD werden in Deutschland über strukturierte Behandlungsprogramme versorgt, für beide gibt es eine Nationale VersorgungsLeitlinie. Diese Rubrik sammelt die Leitlinien, die Anforderungen des G-BA an die Programme, die Fachgesellschaften und Patientenorganisationen sowie die internationalen Berichte GOLD und GINA."},
+  {id:"openaccess", h:150, num:"10", name:"Open Access & Discovery"},
+  {id:"register", h:212, num:"11", name:"Studienregister & Preprints"},
+  {id:"volltext", h:100, num:"12", name:"Volltext beschaffen"},
 ];
 // === CATS-BLOCK-ENDE ===
 
@@ -2441,7 +2443,28 @@ const DB = [
   {c:"postcovid", n:"WHO — Post COVID-19 condition", de:0, d:"Falldefinition, Leitlinienempfehlungen und der internationale Forschungsstand der Weltgesundheitsorganisation.", t:"portal", u:"https://www.who.int/teams/health-care-readiness/post-covid-19-condition"},
   {c:"postcovid", n:"CDC — Long COVID", de:0, d:"US-Gesundheitsbehörde: Krankheitsbild, Häufigkeitsdaten und Hinweise für die ärztliche Praxis.", t:"portal", u:"https://www.cdc.gov/covid/long-term-effects/"},
   {c:"postcovid", n:"NIH RECOVER", de:0, d:"Das große US-Forschungsprogramm zu Long COVID — Studienübersicht, Ergebnisse und laufende Rekrutierung.", t:"portal", u:"https://recovercovid.org/"},
-  // 09 — Open Access & Discovery
+  // 09 — Chronische Atemwegserkrankungen
+  {c:"atemwege", n:"PubMed mit Atemwegs-Filter", de:0, d:"Ihre Suche, eingegrenzt auf die Schlagworte COPD und Asthma: die Trefferliste ohne den Rest der Lungenliteratur.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s+AND+(%22Pulmonary+Disease%2C+Chronic+Obstructive%22%5BMeSH+Terms%5D+OR+%22Asthma%22%5BMeSH+Terms%5D)"},
+  {c:"atemwege", n:"Nationale VersorgungsLeitlinie Asthma", de:1, d:"Die deutsche Leitlinie zur Asthmaversorgung mit Langfassung, Kurzfassung und Patientenleitlinie.", t:"portal", u:"https://www.leitlinien.de/themen/asthma"},
+  {c:"atemwege", n:"Nationale VersorgungsLeitlinie COPD", de:1, d:"Was bei COPD gelten soll, von der Diagnostik bis zur Langzeitsauerstofftherapie, mit den Empfehlungen zur Versorgungskoordination.", t:"portal", u:"https://www.leitlinien.de/themen/copd"},
+  {c:"atemwege", n:"DGP: Leitlinien der Pneumologie", de:1, d:"Die Leitlinienseite der Fachgesellschaft: was gilt, was in Überarbeitung ist und wer daran mitschreibt.", t:"portal", u:"https://pneumologie.de/publikationen/leitlinien"},
+  {c:"atemwege", n:"G-BA: Disease-Management-Programme", de:1, d:"Die Anforderungen an die strukturierten Behandlungsprogramme Asthma bronchiale und COPD: wer eingeschrieben wird, was dokumentiert und was vergütet wird.", t:"portal", u:"https://www.g-ba.de/themen/disease-management-programme/"},
+  {c:"atemwege", n:"Deutsche Atemwegsliga", de:1, d:"Arbeitsgemeinschaft der Fachgesellschaft zu Asthma und COPD mit Empfehlungen, Inhalationsschulung und Materialien für die Praxis.", t:"portal", u:"https://www.atemwegsliga.de/"},
+  {c:"atemwege", n:"Lungeninformationsdienst", de:1, d:"Der Informationsdienst von Helmholtz Munich zu Lungenkrankheiten: Krankheitsbilder, Studienlage und laufende Studien, allgemeinverständlich aufbereitet.", t:"live", u:"https://www.lungeninformationsdienst.de/search?tx_solr%5Bq%5D=%s"},
+  {c:"atemwege", n:"Deutsches Zentrum für Lungenforschung (DZL)", de:1, d:"Das vom Bund geförderte Forschungszentrum zu Lungenkrankheiten: Standorte, Krankheitsbereiche und Studien der translationalen Lungenforschung.", t:"live", u:"https://www.dzl.de/?s=%s"},
+  {c:"atemwege", n:"Deutsche Gesellschaft für Pneumologie (DGP)", de:1, d:"Die wissenschaftliche Fachgesellschaft des Fachs: Stellungnahmen, Positionen und Kongressbeiträge zur pneumologischen Versorgung.", t:"portal", u:"https://pneumologie.de/"},
+  {c:"atemwege", n:"Lungenärzte im Netz", de:1, d:"Das Patientenportal der pneumologischen Berufsverbände: Krankheitsbilder, Therapien und die Arztsuche nach Region.", t:"portal", u:"https://www.lungenaerzte-im-netz.de/"},
+  {c:"atemwege", n:"Deutscher Allergie- und Asthmabund (DAAB)", de:1, d:"Betroffenenverband für Asthma und Allergie mit Beratung, Schulungsangeboten und Stellungnahmen zur Versorgung.", t:"portal", u:"https://www.daab.de/"},
+  {c:"atemwege", n:"AG Lungensport in Deutschland", de:1, d:"Die Dachorganisation des Lungensports: Gruppensuche nach Postleitzahl, Verordnungswege und die Voraussetzungen der Kostenübernahme.", t:"portal", u:"https://www.lungensport.org/"},
+  {c:"atemwege", n:"Mukoviszidose e. V. und Patientenregister", de:1, d:"Verband und Berichte des deutschen Mukoviszidose-Registers: Versorgungslage, Behandlungsergebnisse und die Entwicklung der Lebenserwartung.", t:"live", u:"https://www.muko.info/suche?q=%s"},
+  {c:"atemwege", n:"Versorgungsatlas", de:1, d:"Regionale Auswertungen aus den Abrechnungsdaten der vertragsärztlichen Versorgung, darunter Arbeiten zu Asthma, COPD und ihrer Arzneimitteltherapie.", t:"portal", u:"https://www.versorgungsatlas.de/"},
+  {c:"atemwege", n:"GOLD-Report zu COPD", de:0, d:"Der international maßgebliche Bericht zur COPD, jährlich fortgeschrieben, mit der Einteilung nach Schweregraden und den Stufenschemata.", t:"portal", u:"https://goldcopd.org/"},
+  {c:"atemwege", n:"GINA-Bericht zu Asthma", de:0, d:"Die Global Initiative for Asthma mit dem jährlichen Strategiebericht, an dem sich die nationalen Leitlinien ausrichten.", t:"portal", u:"https://ginasthma.org/"},
+  {c:"atemwege", n:"European Respiratory Society (ERS)", de:0, d:"Die europäische Fachgesellschaft mit Leitlinien, Positionspapieren und dem European Lung White Book zur Krankheitslast in Europa.", t:"live", u:"https://www.ersnet.org/?s=%s"},
+  {c:"atemwege", n:"European Lung Foundation", de:0, d:"Die Patientenorganisation der europäischen Fachgesellschaft: Informationen in mehreren Sprachen und die Beteiligung Betroffener an Leitlinien.", t:"live", u:"https://europeanlung.org/?s=%s"},
+  {c:"atemwege", n:"WHO: chronische Atemwegserkrankungen", de:0, d:"Zahlen und Empfehlungen der Weltgesundheitsorganisation zu COPD und Asthma, mit der globalen Krankheitslast und den Risikofaktoren.", t:"portal", u:"https://www.who.int/health-topics/chronic-respiratory-diseases"},
+
+  // 10 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
@@ -2452,7 +2475,7 @@ const DB = [
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
-  // 10 — Studienregister & Preprints
+  // 11 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
   {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
@@ -2460,7 +2483,7 @@ const DB = [
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
   {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
-  // 11 — Volltext beschaffen
+  // 12 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
   {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
@@ -2584,6 +2607,7 @@ const CHIPS = [
   "Diabetes",
   "Herzinsuffizienz",
   "COPD",
+  "Asthma",
   "Disease-Management-Programm",
   "Long COVID",
   "multimorbidity",
