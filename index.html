@@ -2336,9 +2336,11 @@ const CATS = [
    hinweis:"Eine chronische Erkrankung, die aus einer Infektion entsteht, und ein Feld, in dem die Versorgungsfragen dieses Hubs besonders scharf gestellt sind: Wer stellt die Diagnose, wer koordiniert, wer bezahlt die Rehabilitation? Diese Rubrik bündelt Leitlinie, Anlaufstellen, Forschungsnetze und die Verbände der Betroffenen, für Long COVID und das verwandte ME/CFS."},
   {id:"atemwege", h:185, num:"09", name:"Chronische Atemwegserkrankungen",
    hinweis:"Asthma und COPD werden in Deutschland über strukturierte Behandlungsprogramme versorgt, für beide gibt es eine Nationale VersorgungsLeitlinie. Diese Rubrik sammelt die Leitlinien, die Anforderungen des G-BA an die Programme, die Fachgesellschaften und Patientenorganisationen sowie die internationalen Berichte GOLD und GINA."},
-  {id:"openaccess", h:150, num:"10", name:"Open Access & Discovery"},
-  {id:"register", h:212, num:"11", name:"Studienregister & Preprints"},
-  {id:"volltext", h:100, num:"12", name:"Volltext beschaffen"},
+  {id:"niere", h:200, num:"10", name:"Nierenerkrankungen & Dialyse",
+   hinweis:"Die chronische Nierenkrankheit bleibt lange unbemerkt und endet bei einem Teil der Betroffenen in der Dialyse oder der Transplantation. Beides ist in Deutschland eigens geregelt: die Dialyse ueber die Qualitaetssicherungsrichtlinie des G-BA und Wochenpauschalen, die Transplantation ueber das Transplantationsgesetz und Eurotransplant. Diese Rubrik sammelt die Fachgesellschaften, die Register mit den Warteliste- und Spendezahlen, die Patientenverbaende und die internationalen Leitlinien."},
+  {id:"openaccess", h:150, num:"11", name:"Open Access & Discovery"},
+  {id:"register", h:212, num:"12", name:"Studienregister & Preprints"},
+  {id:"volltext", h:100, num:"13", name:"Volltext beschaffen"},
 ];
 // === CATS-BLOCK-ENDE ===
 
@@ -2464,7 +2466,27 @@ const DB = [
   {c:"atemwege", n:"European Lung Foundation", de:0, d:"Die Patientenorganisation der europäischen Fachgesellschaft: Informationen in mehreren Sprachen und die Beteiligung Betroffener an Leitlinien.", t:"live", u:"https://europeanlung.org/?s=%s"},
   {c:"atemwege", n:"WHO: chronische Atemwegserkrankungen", de:0, d:"Zahlen und Empfehlungen der Weltgesundheitsorganisation zu COPD und Asthma, mit der globalen Krankheitslast und den Risikofaktoren.", t:"portal", u:"https://www.who.int/health-topics/chronic-respiratory-diseases"},
 
-  // 10 — Open Access & Discovery
+  // 10 — Nierenerkrankungen & Dialyse
+  {c:"niere", n:"PubMed mit Nieren-Filter", de:0, d:"Die Suche wird um die MeSH-Begriffe fuer chronische Niereninsuffizienz, Dialyse und Transplantation erweitert.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s+AND+(%22Renal+Insufficiency%2C+Chronic%22%5BMeSH%5D+OR+%22Renal+Dialysis%22%5BMeSH%5D+OR+%22Kidney+Transplantation%22%5BMeSH%5D)"},
+  {c:"niere", n:"Deutsche Nierenstiftung", de:1, d:"Aufklaerung und Foerderung, mit Materialien zur Frueherkennung und zur Krankheitslast in Deutschland.", t:"live", u:"https://www.nierenstiftung.de/?s=%s"},
+  {c:"niere", n:"Bundesverband Niere", de:1, d:"Der Dachverband der Dialysepatienten, mit Stellungnahmen zu Dialysequalitaet, Fahrtkosten und Transplantation.", t:"live", u:"https://www.bundesverband-niere.de/?s=%s"},
+  {c:"niere", n:"KDIGO", de:0, d:"Die internationalen Leitlinien zur Nierenkrankheit, Grundlage auch der deutschen Stadieneinteilung nach GFR und Albuminurie.", t:"live", u:"https://kdigo.org/?s=%s"},
+  {c:"niere", n:"American Society of Nephrology", de:0, d:"Die groesste nephrologische Fachgesellschaft, mit Positionen zur Dialysefinanzierung und zur Heimdialyse.", t:"live", u:"https://www.asn-online.org/search/?q=%s"},
+  {c:"niere", n:"International Society of Nephrology", de:0, d:"Weltweite Fachgesellschaft, Traegerin des Global Kidney Health Atlas mit den Laendervergleichen zur Nierenersatztherapie.", t:"live", u:"https://www.theisn.org/?s=%s"},
+  {c:"niere", n:"Eurotransplant", de:0, d:"Die Vermittlungsstelle fuer acht Laender, mit den Wartelisten, Vermittlungsregeln und Jahresberichten.", t:"live", u:"https://www.eurotransplant.org/search/?q=%s"},
+  {c:"niere", n:"Deutsche Gesellschaft fuer Nephrologie", de:1, d:"Die Fachgesellschaft, Mittraegerin der Leitlinien und Herausgeberin der Zahlen zur Nierenersatztherapie in Deutschland.", t:"portal", u:"https://www.dgfn.eu/"},
+  {c:"niere", n:"Deutsche Stiftung Organtransplantation", de:1, d:"Die Koordinierungsstelle nach Transplantationsgesetz, mit den Jahresberichten zur Organspende je Bundesland und Klinik.", t:"portal", u:"https://www.dso.de/"},
+  {c:"niere", n:"Transplantation verstehen", de:1, d:"Patienteninformation zu Wartezeit, Lebendspende und Nachsorge, getragen von Fachgesellschaften und Selbsthilfe.", t:"portal", u:"https://www.transplantation-information.de/"},
+  {c:"niere", n:"National Kidney Foundation", de:0, d:"US-Organisation, Traegerin der KDOQI-Leitlinien und vieler Patientenmaterialien.", t:"portal", u:"https://www.kidney.org/"},
+  {c:"niere", n:"ERA", de:0, d:"Die europaeische Nierengesellschaft, Traegerin des ERA-Registers mit den europaeischen Dialyse- und Transplantationszahlen.", t:"portal", u:"https://www.era-online.org/"},
+  {c:"niere", n:"NICE, Nierenerkrankungen", de:0, d:"Britische Leitlinien zu chronischer Nierenkrankheit, Dialyse und Transplantation, mit den Qualitaetsstandards.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
+  {c:"niere", n:"Kidney International", de:0, d:"Die Leitzeitschrift des Feldes, Organ der International Society of Nephrology.", t:"portal", u:"https://www.kidney-international.org/"},
+  {c:"niere", n:"Nephrology Dialysis Transplantation", de:0, d:"Zeitschrift der europaeischen Gesellschaft, viele Arbeiten aus den europaeischen Registern.", t:"portal", u:"https://academic.oup.com/ndt"},
+  {c:"niere", n:"JASN", de:0, d:"Journal of the American Society of Nephrology, Schwerpunkt klinische und translationale Nephrologie.", t:"portal", u:"https://journals.lww.com/jasn"},
+  {c:"niere", n:"American Journal of Kidney Diseases", de:0, d:"Zeitschrift mit vielen Arbeiten zur Versorgungsforschung, Dialysequalitaet und Kosten.", t:"portal", u:"https://www.ajkd.org/"},
+  {c:"niere", n:"BMC Nephrology", de:0, d:"Open Access, breite Streuung, viele Arbeiten aus Registern und Kohorten.", t:"portal", u:"https://bmcnephrol.biomedcentral.com/"},
+
+  // 11 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
@@ -2475,7 +2497,7 @@ const DB = [
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
-  // 11 — Studienregister & Preprints
+  // 12 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
   {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
@@ -2483,7 +2505,7 @@ const DB = [
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
   {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
-  // 12 — Volltext beschaffen
+  // 13 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
   {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
@@ -2610,6 +2632,7 @@ const CHIPS = [
   "Asthma",
   "Disease-Management-Programm",
   "Long COVID",
+  "Dialyse",
   "multimorbidity",
   "chronic care",
 ];
