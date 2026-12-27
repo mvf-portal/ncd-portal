@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43242203",
+  "journal": "J Peripher Nerv Syst",
+  "year": "2027",
+  "author": "Lammerts J et al.",
+  "pubdate": "März 2027",
+  "added": "26.12.2026",
+  "doi": "10.1111/jns.70200",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Neun europäische Zentren, Deutsche Beteiligung; Versorgungspraxis für spezialisierte Neurologie",
+  "title": "Plasmapherese und Immunadsorption bei refraktärer CIDP: 55 % Verbesserungen in multizentrischer Realwelt-Analyse",
+  "sum": "Internationale Realwelt-Studie zur Wirksamkeit und Sicherheit von Plasmapherese und Immunadsorption bei Patienten mit therapieresistenter chronisch entzündlicher demyelinisierender Polyradiculoneuropathie.",
+  "result": "Bei 99 CIDP-Patienten verbesserten sich 55 % nach Plasmapherese-Induktion (n=77) und 64 % nach Immunadsorption (n=22). Jedoch verschlechterten sich 47 % innerhalb von 3 Monaten wieder. Nebenwirkungen traten bei 32 % auf, sechs davon schwerwiegend. Erhaltungstherapie (38 Patienten, Mediandauer 11 Monate) war nötig.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235306",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Hu D et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12877-026-08318-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Modell basiert auf internationalem Framework; Potenziell adaptierbar für deutsches Versorgungsmanagement älterer Chroniker",
+  "title": "Checkliste für Gesundheitsmanagement bei älteren Patienten mit chronischer Behinderung verbessert Selbstwirksamkeit um 34 %",
+  "sum": "Methodische Studie mit Delphi-Expert*innen-Konsens zur Entwicklung einer Managementcheckliste für ältere Patienten mit chronischer krankheitsbedingter Behinderung; Pilotumsetzung bei 20 Patienten mit Messungen des GSES und SF-36.",
+  "result": "Finale Checkliste mit 4 Domänen, 13 Subdomänen und 34 Items. Experten-Zustimmungsraten 93,3 % und 100 %; Kendall's W signifikant. GSES stieg von 15,35±3,77 auf 20,60±4,04 (Z=-3,84, p<0,001); SF-36 Total von 295,89±63,14 auf 461,98±106,30 (p<0,001). Kleine unkontrollierte Stichprobe, daher explorativ.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235288",
+  "journal": "BMC Nephrol",
+  "year": "2026",
+  "author": "Butler-Dawson J et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12882-026-05408-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Guatemala-Daten mit beruflichem Kontext; Validierung in größeren Kohorten erforderlich, aber Biomarker-Ansatz für Versorgung relevant",
+  "title": "Urinarische Protein-Biomarker deuten frühe Nierenschäden bei guatemaltekischen Zuckerrohrarbeitern an",
+  "sum": "Pilot-Studie an Landarbeitern in Guatemala (CKDu-Endemieregion) mit neuem Panel von 21 Protein-Biomarkern der Nierenschädigung, gemessen in Vor- und Nach-Schicht-Urinproben.",
+  "result": "Fünf Biomarker waren signifikant erhöht bei reduzierter Nierenfunktion: Retinol-bindendes Protein 4, MCP-1, Clusterin, Neutrophilen-Gelatinase-assoziiertes Lipocalin (NGAL) und β2-Mikroglobulin (FDR < 0,1). Ergebnisse deuten auf Potential für Früherkennung von Nierenschaden hin.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43230227",
+  "journal": "Ups J Med Sci",
+  "year": "2026",
+  "author": "Janson C",
+  "pubdate": "15.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.48101/ujms.v131.14707",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Schweden mit vergleichbarem Versicherungssystem; Erkennung von Over- und Underuse in Praxis relevant für Deutschland",
+  "title": "Zu- und Unterversorgung mit inhalierten Kortikosteroiden bei COPD erfordert differenzierte Indikation",
+  "sum": "Narrative Übersicht zur Bewertung von Nutzen und Schäden der Inhalationssteroidbehandlung bei COPD unter Berücksichtigung der schwedischen Versorgungspraxis.",
+  "result": "Inhalierte Kortikosteroide reduzieren Exazerbationen und Mortalität, verschärfen aber das Infektionsrisiko und fördern Osteoporose und Diabetes. Patienten ohne Exazerbationen und mit wiederholten Lungeninfektionen sollten sie meiden; Exazerbationen, hohe Bluteosinophile und begleitendes Asthma sprechen für ihren Einsatz.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43167438",
+  "journal": "J Patient Rep Outcomes",
+  "year": "2026",
+  "author": "Nathanson J et al.",
+  "pubdate": "19.09.2026",
+  "added": "10.12.2026",
+  "doi": "10.1186/s41687-026-01205-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Englischsprachige Länder; Instrument validiert für multidimensionale Behinderungsmessung im Versorgungskontext",
+  "title": "Episodic Disability Questionnaire erfasst Versorgungsbedarf bei Long COVID präzise in vier Ländern",
+  "sum": "Validierungsstudie des Episodic Disability Questionnaire (EDQ) mit 35 Items und eines 21-Item-Supplements zur Erfassung der Multi-Dimensionalität episodischer Behinderung bei 798 Long-COVID-Patienten in Kanada, Irland, UK und USA.",
+  "result": "EDQ und LC-EDQ Supplement erfüllten Validitätskriterien: Sensibilität ≥5/7 für 89 % der Items (16/18 im Sensibilitätsfragebogen). Medianales Alter 47 Jahre, 82 % weiblich, Median 2 Jahre mit Long COVID. Tool erwies sich als praktisch und durchführbar.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43003811",
+  "journal": "Nat Commun",
+  "year": "2026",
+  "author": "Kayongo A et al.",
+  "pubdate": "06.10.2026",
+  "added": "09.11.2026",
+  "doi": "10.1038/s41467-026-78400-4",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "errata": [],
+  "transfer": "Uganda und Deutschland (Charité), generalisierbar auf strukturierte Versorgung mit Infektions- und Lungenfachbeteiligung",
+  "title": "Mikrobiom-Instabilität und Entzündung bei HIV-assoziierter COPD: Multi-Omics in Uganda-Kohorte",
+  "sum": "Integrative Studie mit Daten von 200 Erwachsenen aus Uganda (160 mit 2-Jahres-Follow-up) zur Beziehung zwischen Atemwegsmikrobiom und chronischer Entzündung bei HIV-assoziierter COPD mittels 16S-rRNA, Zytokine und Transkriptomik.",
+  "result": "Mikrobiom-Gemeinschaften wurden durch zeitliche ökologische Dynamik geprägt, nicht primär durch HIV- oder COPD-Status. HIV-assoziierte COPD zeigte erkrankungsspezifische Mikrobiotasignaturen mit entzündlicher Umgestaltung in der Sputumtranskripto­mik. Diskrete Mikrobiotataxa koppelten an entzündliche und immune Programme.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43240940",
   "journal": "J Immunother Cancer",
   "year": "2026",
