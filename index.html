@@ -2516,78 +2516,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Prev Chronic Dis", year:"2026", pmid:"43231558",
-    author:"Yuasa E et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.5888/pcd23.260101",
+    journal:"BMJ Open", year:"2026", pmid:"43243335",
+    author:"van Eijndhoven JMG et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-121546",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Post-COVID-19 Symptome bei zwei Dritteln nach 3 Jahren persistierend",
+    sum:"Niederländische Längsschnittstudie über 3 Jahre zur Prävalenz und Auswirkungen von Post-COVID-19 auf Lebensqualität.",
+    result:"66,2 % der Patienten zeigten 3 Jahre nach akuter COVID-19 anhaltende Post-COVID-19-Symptome. Betroffene wiesen Reduktion der Lebensqualität um 0,15 Punkte auf der EQ-5D-Skala auf (95%-KI -0,18 bis -0,13). Frauen (OR 2,42), höherer BMI (OR 1,04 pro kg/m²) und mehr Komorbiditäten (OR 1,68 pro zusätzliche Erkrankung) waren mit höherer Post-COVID-19-Prävalenz assoziiert.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem, europäische Versorgungsstrukturen"
+  },
+  {
+    journal:"Int J Chron Obstruct Pulmon Dis", year:"2026", pmid:"43248735",
+    author:"Shang Y et al.", pubdate:"22.12.2026",
+    added:"28.12.2026", doi:"10.2147/COPD.S656737",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Frühe bronchodilatatoren-Therapie senkte Exazerbations-Komplikationen bei COPD um 36 %",
+    sum:"Chinesische Kohortenstudie mit 1948 Patienten zu Effekten früher Medikation in den ersten 48 Stunden bei hospitalisierten COPD-Exazerbationen auf klinische Ergebnisse.",
+    result:"Frühe Kurzwirkdauer-Bronchodilatatoren versus keine frühe Gabe waren mit niedrigerem Risiko für adverse Entlassungsverhältnisse assoziiert (OR 0,64; 95%-KI 0,50-0,83). Systemische Kortikosteroide in Patienten mit Organ-/Stoffwechsel-Hochrisiko zeigten OR 0,51 (95%-KI 0,30-0,85).",
+    transfer:"China, aber Effekt der Früh-Intervention auf Versorgungsqualität übertragbar"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43249736",
+    author:"Lu Y et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2032765",
     pubtype:["Journal Article"], errata:[],
-    title:"Elektronische Patientendaten erfassen unterschätzte CKD-Häufigkeit um 2,4%",
-    sum:"Algorithmus-basierte Auswertung von EHR-Daten aus 240.460 Erwachsenen zur Erfassung präexistenter, neu diagnostizierter und undiagnostizierter CKD mit Vergleich zwischen Bevölkerungsgruppen.",
-    result:"Kumulative CKD-Prävalenz 13,9%; davon 9,3% vorher diagnostiziert, 2,2% neu diagnostiziert, 2,4% undiagnostiziert (17,3% aller CKD-Fälle). Schwarze oder Ureinwohner zeigten höhere Prävalenz (18,5% bzw. 17,0%) als weiße Amerikaner (13,3%). Von diagnostizierten Fällen zeigten nur 41,1% laborbasierte Evidenz.",
-    transfer:"USA – Versorgungsungleichheit und Screening-Lücken erkannt, aber US-Kontext unterscheidet sich grundlegend von Deutschland"
+    title:"Häufigeres Zähneputzen mit weniger Stoffwechsel- und Atemwegserkrankungen assoziiert",
+    sum:"Chinesische Querschnittstudie mit 5642 älteren Erwachsenen zu Assoziationen zwischen Zahnputzhäufigkeit und chronischen Erkrankungen.",
+    result:"Mindestens zweimal tägliches Zähneputzen war mit niedrigerem Risiko für endokrine/Stoffwechsel-Erkrankungen assoziiert (OR 0,778; 95%-KI 0,668-0,905) und Atemwegserkrankungen (OR 0,762; 95%-KI 0,599-0,970). Auch gesamte Komorbiditäts-Last (Charlson-Index) war um 0,031 Punkte niedriger (95%-KI -0,056 bis -0,006).",
+    transfer:"China, aber Mundgesundheit als universeller Prävention-Ansatz"
   },
   {
-    journal:"Toxins (Basel)", year:"2026", pmid:"43239455",
-    author:"Belmouaz M et al.", pubdate:"15.12.2026",
-    added:"24.12.2026", doi:"10.3390/toxins18120543",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Verbesserte Dialyseverfahren reduzieren mittlere Moleküle und proteingebundene Toxine",
-    sum:"Narrative Übersichtsarbeit zu Mechanismen und Verfahren der urämischen Toxinelimination bei Hämodialyse-Patienten, Vergleich konventioneller HD mit Online-Hämodialfiltration und Expanded Hemodialysis.",
-    result:"Online-HDF mit hohen Konvektionsvolumina und Medium-Cutoff- oder Super-High-Flux-Membranen (HDx) verbessern Clearance großer mittlerer Moleküle gegenüber konventioneller HD. Proteingebundene urämische Toxine bleiben problematisch; Kombination mit Displacern oder Sorbenspatronen zeigt ermutigende Ergebnisse. Behandlung mit Dialyseverfahren höherer Effizienz könnte Morbidität und Mortalität im Langzeitverlauf verbessern.",
-    transfer:"Internationale Fachoverview ohne neue Versorgungsdaten – grundsätzlich auf Deutschland übertragbar, da Hämodialyse-Standards vergleichbar"
-  },
-  {
-    journal:"Front Immunol", year:"2026", pmid:"43236163",
-    author:"Shimizu F et al.", pubdate:"09.12.2026",
-    added:"24.12.2026", doi:"10.3389/fimmu.2026.1988859",
-    pubtype:["Case Reports", "Journal Article"], errata:[],
-    title:"Efgartigimod wirksam und sicher bei typischer und multifokaler CIDP",
-    sum:"Fallserienstudie zu Efgartigimod (Fc-Rezeptor-Blocker) bei 8 Patienten mit typischer CIDP (n=4) und multifokaler CIDP (n=4) in Japan von Dezember 2024 bis Februar 2026.",
-    result:"Bei typischer CIDP klinische Ansprache in 3/4 Patienten; bei multifokaler CIDP alle 4/4 Patienten zeigten Ansprache (definiert als ≥1 Punkt Rückgang INCAT-Score oder ≥4 Zentil-Punkte IRODS-Anstieg oder ≥10% Griffstärke-Steigerung). Keine unerwünschten Arzneimittelwirkungen. Follow-up 2–12 Monate.",
-    transfer:"Japan, kleine Fallserie – real-world Daten zu neuer Therapie für seltene Neuropathie ohne Deutschland-Bezug"
-  },
-  {
-    journal:"J Neurol", year:"2026", pmid:"43153017",
-    author:"Kneer K et al.", pubdate:"08.12.2026",
-    added:"08.12.2026", doi:"10.1007/s00415-026-14105-4",
+    journal:"Front Public Health", year:"2026", pmid:"43249650",
+    author:"Lu Q et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2010279",
     pubtype:["Journal Article"], errata:[],
-    title:"Hochauflösungs-Ultraschall differenziert CIDP von Anti-MAG-Neuropathie",
-    sum:"Prospektive Längsschnittstudie mit Hochauflösungs-Nervenultraschall (HRUS) an 50 Patienten (11 Anti-MAG, 14 MGUS-CIDP, 25 CIDP) zur Differenzierung autoimmun-demyelinisierender Neuropathien.",
-    result:"Nervenvergrößerung war bei Anti-MAG signifikant weniger ausgeprägt als bei CIDP (p &lt; 0,05); MGUS-CIDP und CIDP zeigten keine signifikanten sonomorphologischen Unterschiede (p &gt; 0,05). Längsschnittlich keine signifikanten Änderungen in CSA oder UPSS über 12 Monate in allen Gruppen. HRUS könnte zwischen MGUS-CIDP/CIDP und Anti-MAG differenzieren, Validation in größeren Kohorten erforderlich.",
-    transfer:"Deutsche Zentren (Tübingen), strukturierte Nervenbeurteilung für Diagnostik übertragbar"
+    title:"Cadmium-Exposition erhöhte COPD-Risiko bei Männern um 54 %",
+    sum:"US-amerikanische Querschnittstudie (NHANES) mit 3863 Erwachsenen plus externe Validierung in China zu Effekten von Schwermetall-Gemischen auf Luftflussobstruktion.",
+    result:"Cadmium war signifikant mit Luftflussobstruktion assoziiert (OR 1,305; 95%-KI 1,120-1,521). Assoziation war stärker bei Männern (OR 1,536; 95%-KI 1,268-1,859) als Frauen. Externe Validierung in 80 chinesischen Männern bestätigte Cadmium-Assoziation (OR 3,052; 95%-KI 1,437-6,481).",
+    transfer:"USA-Daten, aber Cadmium-Befund extern validiert, Umweltprävention übertragbar"
   },
   {
-    journal:"PLoS One", year:"2026", pmid:"43123868",
-    author:"Stein C et al.", pubdate:"02.12.2026",
-    added:"02.12.2026", doi:"10.1371/journal.pone.0363996",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Negative Erwartungen verschärfen kognitive Fatigue im Post-COVID-Syndrom",
-    sum:"Experimentelle Studie mit 39 Post-COVID-Patienten zur Prüfung, ob negative Erwartungsinstruktionen vor kognitiven und körperlichen Aufgaben die subjektive Fatigue verändern.",
-    result:"Negative Erwartungsgruppe berichtete bei kognitiver Aufgabe höhere Fatigue und stärkeren Stopp-Drang (Urge to stop) als Kontrollen; objektive Task-Performance blieb unbeeinträchtigt. Bei körperlicher Aufgabe keine Gruppenunterschiede. Befund unterstützt, dass Symptomerwartungen subjektive Fatigue-Erfahrung bei post-COVID modulieren.",
-    transfer:"Deutsche Studie (Hamburg), Versorgungsimplikation: Psychologische Faktoren im Fatigue-Management berücksichtigen"
-  },
-  {
-    journal:"BMC Cancer", year:"2026", pmid:"43235097",
-    author:"Yang S et al.", pubdate:"29.09.2026",
-    added:"23.12.2026", doi:"10.1186/s12885-026-17043-6",
+    journal:"Front Public Health", year:"2026", pmid:"43247300",
+    author:"Sha S et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2029936",
     pubtype:["Journal Article"], errata:[],
-    title:"Zanubrutinib in CLL: 3-Jahres-ereignisfreies Überleben 91,6% unter Erstlinientherapie",
-    sum:"Retrospektive Kohortenstudie von 410 Patienten mit CLL/SLL unter Zanubrutinib (BTK-Inhibitor) an neun chinesischen Zentren von September 2016 bis März 2024; Auswertung von Therapieabbrüchen, Dosisreduktionen und progressionsfreiem Überleben.",
-    result:"Therapie-Abbruch in 76 Patienten (18,5%): Progression 7,8%, Patientenpräferenz 6,1%, unerwünschte Ereignisse 3,7%. Dosisreduktion in 46 Patienten (11,2%), hauptsächlich wegen UE (4,1%). 3-Jahres-EFS 91,6% (95%-KI 83,8–95,8%) unter Erstlinientherapie, 83,2% (74,6–89,1%) bei späterer Gabe. Kein Fortschreiten nach Dosisreduktion bei Median-Follow-up 10,9 Monaten. Zanubrutinib gut verträglich; Wechsel von anderem BTKi wegen UE zeigte Median-Dauer 10,1 Monate.",
-    transfer:"China, Real-world-Daten zu BTK-Inhibitor – Versorgungserfahrung übertragbar, aber System unterscheidet sich von Deutschland"
+    title:"Hälfte der älteren Patienten erhält Behandlung für manche, nicht aber alle Erkrankungen",
+    sum:"Chinesische Querschnittstudie mit 543 älteren Erwachsenen mit Mehrfacherkrankungen zu Unterschieden in der Behandlungsrate zwischen verschiedenen chronischen Erkrankungen bei derselben Person.",
+    result:"50,5 % der Teilnehmer erhielten Behandlung für einige, aber nicht alle Erkrankungen. Für Muskel-Skelett-Erkrankungen war die Wahrscheinlichkeit fehlendes Treatment 40,9 Prozentpunkte höher als für Hypertonie (95%-KI 35,3-46,5); für Augenkrankheiten 40,5 Punkte höher. Unterschied war größer bei Patienten mit monatlichen Arztbesuchen.",
+    transfer:"China, aber Fragmentierung der Versorgung ist internationales Problem"
   },
   {
-    journal:"BMC Microbiol", year:"2026", pmid:"43021070",
-    author:"Carpallo-Porcar B et al.", pubdate:"18.08.2026",
-    added:"12.11.2026", doi:"10.1186/s12866-026-05527-1",
+    journal:"Front Public Health", year:"2026", pmid:"43246721",
+    author:"Wang Y et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1992341",
     pubtype:["Journal Article"], errata:[],
-    title:"Dysbiose im Post-COVID-Syndrom mit Fatigue und Funktionsbeeinträchtigung verbunden",
-    sum:"Cross-sectional Studie zur Darmflora-Zusammensetzung bei 30 Post-COVID-Patienten mit/ohne ME/CFS-ähnliche Symptome im Vergleich zu 20 Kontrollen mittels 16S-rRNA-Sequenzierung.",
-    result:"Escherichia/Shigella war bei Post-COVID mit ME/CFS-ähnlichen Symptomen im Vergleich zu Kontrollen erhöht (signifikantes differentielles Signal); nach Adjustment für Magen-Darm-Symptome und Impfdosis jedoch nicht signifikant. Die Ergebnisse deuten auf phänotypspezifische Unterschiede in der Mikrobiota hin, erfordern aber größere validierungsstudien.",
-    transfer:"Spanische Kohorte, Versorgungsaspekt unklar – primär explorative Microbiota-Signaturen ohne klinische Intervention"
+    title:"Taillenumfang vorhersagekräftiger als BMI für Mehrfacherkrankungen",
+    sum:"Chinesische prospektive Kohortenstudie mit 7465 Erwachsenen zu Vergleich von 11 Adipositas-Indizes zur Vorhersage von Kardiometabolischer Mehrfacherkrankung.",
+    result:"Während 7-jähriger Nachbeobachtung entwickelten 6,5 % (485/7465) Kardiometabolische Mehrfacherkrankung. Taillenumfang zeigte HR von 1,68 (95%-KI 1,54-1,84) pro SD-Zunahme; Waist-to-Height-Ratio HR 1,65 (95%-KI 1,50-1,81). C-Indizes waren 0,723 bzw. 0,714, höher als für BMI.",
+    transfer:"China, aber zentrale Adipositas-Messung international anwendbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2598,7 +2588,7 @@ const RADAR_STAND = "28.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ncd";
 const RADAR_EIGENES = 7;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07", "2027-01-29", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-09"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2612,7 +2602,7 @@ const ZUL_DIGA = 1;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "28.12.2026";
+const NEWS_STAND = "29.12.2026";
 const NEWS = [
   {titel:"Mikrostromtherapie bei Herzinsuffizienz: Berlin Heals startet C-MIC IV", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/mikrostromtherapie-bei-herzinsuffizienz-berlin-heals-startet-c-mic-iv/"},
   {titel:"COPD auch bei unter 50-Jährigen: Lungenverbände fordern Früherkennung", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/copd-auch-bei-unter-50-jaehrigen-lungenverbaende-fordern-frueherkennung/"},

@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43249736",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lu Y et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2032765",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Mundgesundheit als universeller Prävention-Ansatz",
+  "title": "Häufigeres Zähneputzen mit weniger Stoffwechsel- und Atemwegserkrankungen assoziiert",
+  "sum": "Chinesische Querschnittstudie mit 5642 älteren Erwachsenen zu Assoziationen zwischen Zahnputzhäufigkeit und chronischen Erkrankungen.",
+  "result": "Mindestens zweimal tägliches Zähneputzen war mit niedrigerem Risiko für endokrine/Stoffwechsel-Erkrankungen assoziiert (OR 0,778; 95%-KI 0,668-0,905) und Atemwegserkrankungen (OR 0,762; 95%-KI 0,599-0,970). Auch gesamte Komorbiditäts-Last (Charlson-Index) war um 0,031 Punkte niedriger (95%-KI -0,056 bis -0,006).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249650",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lu Q et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2010279",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten, aber Cadmium-Befund extern validiert, Umweltprävention übertragbar",
+  "title": "Cadmium-Exposition erhöhte COPD-Risiko bei Männern um 54 %",
+  "sum": "US-amerikanische Querschnittstudie (NHANES) mit 3863 Erwachsenen plus externe Validierung in China zu Effekten von Schwermetall-Gemischen auf Luftflussobstruktion.",
+  "result": "Cadmium war signifikant mit Luftflussobstruktion assoziiert (OR 1,305; 95%-KI 1,120-1,521). Assoziation war stärker bei Männern (OR 1,536; 95%-KI 1,268-1,859) als Frauen. Externe Validierung in 80 chinesischen Männern bestätigte Cadmium-Assoziation (OR 3,052; 95%-KI 1,437-6,481).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248735",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Shang Y et al.",
+  "pubdate": "22.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.2147/COPD.S656737",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China, aber Effekt der Früh-Intervention auf Versorgungsqualität übertragbar",
+  "title": "Frühe bronchodilatatoren-Therapie senkte Exazerbations-Komplikationen bei COPD um 36 %",
+  "sum": "Chinesische Kohortenstudie mit 1948 Patienten zu Effekten früher Medikation in den ersten 48 Stunden bei hospitalisierten COPD-Exazerbationen auf klinische Ergebnisse.",
+  "result": "Frühe Kurzwirkdauer-Bronchodilatatoren versus keine frühe Gabe waren mit niedrigerem Risiko für adverse Entlassungsverhältnisse assoziiert (OR 0,64; 95%-KI 0,50-0,83). Systemische Kortikosteroide in Patienten mit Organ-/Stoffwechsel-Hochrisiko zeigten OR 0,51 (95%-KI 0,30-0,85).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247300",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Sha S et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2029936",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Fragmentierung der Versorgung ist internationales Problem",
+  "title": "Hälfte der älteren Patienten erhält Behandlung für manche, nicht aber alle Erkrankungen",
+  "sum": "Chinesische Querschnittstudie mit 543 älteren Erwachsenen mit Mehrfacherkrankungen zu Unterschieden in der Behandlungsrate zwischen verschiedenen chronischen Erkrankungen bei derselben Person.",
+  "result": "50,5 % der Teilnehmer erhielten Behandlung für einige, aber nicht alle Erkrankungen. Für Muskel-Skelett-Erkrankungen war die Wahrscheinlichkeit fehlendes Treatment 40,9 Prozentpunkte höher als für Hypertonie (95%-KI 35,3-46,5); für Augenkrankheiten 40,5 Punkte höher. Unterschied war größer bei Patienten mit monatlichen Arztbesuchen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43246721",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Wang Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1992341",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber zentrale Adipositas-Messung international anwendbar",
+  "title": "Taillenumfang vorhersagekräftiger als BMI für Mehrfacherkrankungen",
+  "sum": "Chinesische prospektive Kohortenstudie mit 7465 Erwachsenen zu Vergleich von 11 Adipositas-Indizes zur Vorhersage von Kardiometabolischer Mehrfacherkrankung.",
+  "result": "Während 7-jähriger Nachbeobachtung entwickelten 6,5 % (485/7465) Kardiometabolische Mehrfacherkrankung. Taillenumfang zeigte HR von 1,68 (95%-KI 1,54-1,84) pro SD-Zunahme; Waist-to-Height-Ratio HR 1,65 (95%-KI 1,50-1,81). C-Indizes waren 0,723 bzw. 0,714, höher als für BMI.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43243335",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "van Eijndhoven JMG et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-121546",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, europäische Versorgungsstrukturen",
+  "title": "Post-COVID-19 Symptome bei zwei Dritteln nach 3 Jahren persistierend",
+  "sum": "Niederländische Längsschnittstudie über 3 Jahre zur Prävalenz und Auswirkungen von Post-COVID-19 auf Lebensqualität.",
+  "result": "66,2 % der Patienten zeigten 3 Jahre nach akuter COVID-19 anhaltende Post-COVID-19-Symptome. Betroffene wiesen Reduktion der Lebensqualität um 0,15 Punkte auf der EQ-5D-Skala auf (95%-KI -0,18 bis -0,13). Frauen (OR 2,42), höherer BMI (OR 1,04 pro kg/m²) und mehr Komorbiditäten (OR 1,68 pro zusätzliche Erkrankung) waren mit höherer Post-COVID-19-Prävalenz assoziiert.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43239455",
   "journal": "Toxins (Basel)",
   "year": "2026",
