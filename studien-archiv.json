@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43251561",
+  "journal": "J Int Med Res",
+  "year": "2026",
+  "author": "Liu K et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1177/03000605261514595",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, aber Metabolomuster international relevant, vergleichbar mit europäischen Kohorten",
+  "title": "Insulinsensitivität senkt Risiko für Herz-Nieren-Stoffwechsel-Multimorbidität",
+  "sum": "Longitudinale Studie untersuchte, ob höhere kumulative Insulinsensitivität die Entwicklung kombinierter Herz-, Nieren- und Stoffwechselerkrankungen verhindert.",
+  "result": "Jede Erhöhung um 1 Punkt der Insulinsensitivität war mit um 6% niedrigerem Risiko für Multimorbidität assoziiert (OR: 0,94, 95%-KI: 0,92–0,96). Im höchsten Tertil lag die OR bei 0,44 (95%-KI: 0,35–0,57) versus niedrigstem Tertil. Die Assoziation blieb nach Ausschluss von Dyslipidämie-Patienten bestehen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43250071",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Assefa MC et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1371/journal.pone.0364956",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien als LMIC, Beliefstrukturen und Einkommensfaktoren aber global relevant",
+  "title": "Persönliche Überzeugungen beeinflussen Therapietreue bei älteren Chronikerinnen und Chronikern",
+  "sum": "Querschnittstudie in Äthiopien untersuchte, welche persönlichen, kulturellen und religiösen Faktoren die Medikamentenadhärenz bei älteren Patienten mit chronischen Krankheiten beeinflussen.",
+  "result": "53,4% (221/414) zeigten gute Adhärenz. Patienten mit starken Überzeugungen zur Notwendigkeit von Medikamenten hatten niedrigere Wahrscheinlichkeit für schlechte Adhärenz (AOR: 0,44, 95%-KI: 0,23–0,85), während starke Schadensbedenken (AOR: 3,82, 95%-KI: 1,44–10,13) und finanzielle Belastung (monatlich <2.000 ETB; AOR: 1,85, 95%-KI: 1,01–3,37) mit schlechterer Adhärenz assoziiert waren.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43249466",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Xu B et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.2017921",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, ökologische Ebene, aber Umwelt-Expositions-Strategie global anwendbar",
+  "title": "Umweltbelastung mit PAH erhöht Herz-Nieren-Stoffwechsel-Multimorbidität",
+  "sum": "Querschnittstudie verband Provinz-Ebenen-PAH-Belastungsdaten mit Herz-Nieren-Stoffwechsel-Multimorbidität bei 7.385 chinesischen Älteren, um Umwelt- und Versorgungsrisiken zu charakterisieren.",
+  "result": "Provinzen mit höherer PAH-Schätzung hatten höhere Multimorbidität-Prävalenz. Nach multivariater Anpassung zeigten die meisten PAHs positive Assoziationen, Naphthalin am stärksten (OR: 1,42, 95%-KI: 1,27–1,59), andere Kongenere OR 1,02–1,12. Stärkere Assoziationen bei Frauen, ländlichen Bewohnern und niedriger Bildung (Subgruppenanalysen ohne formale Interaktionstests).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248742",
+  "journal": "Int J Chron Obstruct Pulmon Dis",
+  "year": "2026",
+  "author": "Yang H",
+  "pubdate": "22.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.2147/COPD.S655052",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten, aber einfacher Routineparameter, international übertragbar",
+  "title": "Neutrophil-Plättchen-Quotient sagt Krankenhaussterblichkeit bei COPD voraus",
+  "sum": "Retrospektive Kohortenstudie in zwei großen US-Datenbanken untersuchte, ob der Neutrophil-Plättchen-Quotient bei Aufnahme die Krankenhaussterblichkeit bei COPD-Patienten vorhersagt.",
+  "result": "1.292 Patienten (MIMIC-IV) mit 271 Todesfällen, 2.313 (eICU-CRD) mit 205 Todesfällen. Erhöhter NPR war unabhängig mit höherer Sterblichkeit assoziiert (adjustierte HR MIMIC ≥0,068: 1,293, 95%-KI: 1,002–1,669; eICU ≥0,085: 1,557, 95%-KI: 1,003–2,418). AUCs: 0,613 bzw. 0,611. Nierenfunktion vermittelte partiell die Assoziation (5,79–16,94%).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43247373",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Zhu C et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fneur.2026.1924001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, aber Multimorbidität-Klassifikation für europäische Praxis adaptierbar",
+  "title": "Vier Multimorbidität-Phänotypen bei Schlaganfall mit unterschiedlicher Komplexität",
+  "sum": "Latente-Klassen-Analyse identifizierte Multimorbidität-Muster bei 8.143 Schlaganfallpatienten in China, um Risikostratifizierung für Sekundärprävention zu verbessern.",
+  "result": "Vier Phänotypen: 'Relativ gesund' (22,7%), 'Hohes metabolisches Risiko' mit Hypertonie 93,7% und Diabetes 60,8% (31,8%), 'Arteriosklerose-dominant' 94,5% (12,4%), 'Kardiovaskuläre Läsion' mit universeller Arteriosklerose (33,1%). Älteres Alter, mehr Klinikaufenthalte und Notfallaufnahme waren mit höherer Wahrscheinlichkeit schwererer Phänotypen assoziiert.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246824",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Kim SH et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.1992150",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, Technologie-Transfer auf deutsches System unabhängig von Finanzierung",
+  "title": "Kontinuierliche Glukosemessung verbessert Hypoglykämie-Erkennung bei Diabetes und Nierenerkrankung",
+  "sum": "Scoping Review von 89 Studien analysierte Nutzen kontinuierlicher Glukosemessung (CGM) bei Diabetes über alle Stadien der Nierenerkrankung von nicht-dialysepflichtig bis Nierentransplantation.",
+  "result": "CGM detektierte asymptomatische, nächtliche und dialyseassoziierte Hypoglykämien, die durch Symptome oder intermittierende Tests nicht erkannt wurden. Mittlere relative Differenzen zu Referenzmethoden 8,1–29,0%. Nur 4 randomisierte Studien vorhanden, ein HD-Trial verfehlte seinen primären Endpunkt. Zeit im Zielbereich variierte stark zwischen Populationen. Klinisch bedeutsame Outcomes wenig untersucht.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43249736",
   "journal": "Front Public Health",
   "year": "2026",
