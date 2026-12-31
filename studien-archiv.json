@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43257731",
+  "journal": "Prev Chronic Dis",
+  "year": "2026",
+  "author": "Christian-Afflu SN et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.5888/pcd23.260260",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Fokus auf Gesundheitsungleichheit; Apotheker-Rollen in Deutschland kleiner",
+  "title": "Apotheker-gestützte Gemeinde-Screenings erreichten afroamerikanische Risikopatienten und wiesen 48% auf Ressourcen hin",
+  "sum": "Diese Prozessevaluation untersuchte ein Apotheker-geleitetes Screening-Programm für Prävention chronischer Erkrankungen in schwarzen Gemeinden in Pennsylvania über ein Jahr.",
+  "result": "Bei 104 Screeningevents wurden 410 schwarze Teilnehmende untersucht. Von diesen wurden 197 (48%) auf klinische und soziale Ressourcen hingewiesen. Das Programm identifizierte Risikofaktoren (erhöhter Blutdruck, Tabakgebrauch, Ernährungsunsicherheit, erhöhte Blutglukose, erhöhtes Cholesterin) und bot Nachverfolgung. Empfehlungen: digitale Zustimmung, zentrale Verweiskoordination, Ausweitung der Nachverfolgung.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256786",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Zhao H et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.7189/jogh.16.04422",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, vergleichbar mit deutschem Kontext bezüglich Altersstruktur und ambulanter Versorgung",
+  "title": "Mehrfacherkrankungen erhöhen Sturzrisiko älterer Menschen hauptsächlich über depressive Symptome",
+  "sum": "Diese longitudinale Studie mit chinesischen Daten (2015-2020) untersuchte, wie Mehrfacherkrankungen und depressive Symptome bidirektional zusammenhängen und das Sturzrisiko beeinflussen.",
+  "result": "Bei 10.299 mittelalten und älteren Erwachsenen zeigten sich prospektion Effekte: Mehrfacherkrankungen → depressive Symptome → Stürze. Depressive Symptome medierten den Effekt der Mehrfacherkrankungen auf Stürze teilweise. Stürze wiederum sagten spätere depressive Symptome voraus. Keine signifikanten Geschlechtsunterschiede in den Pfaden insgesamt.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255750",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Liu R et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2041074",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, strukturelle Unterschiede zur deutschen Krankenhausbetreuung, aber relevant für multiprofessionelle Prävention",
+  "title": "Bessere Pflege-Patienten-Beziehung und Sturzprävention hängen mit höherem Sturzrisikobewusstsein zusammen",
+  "sum": "Diese Querschnittsstudie untersuchte bei 410 hospitalisierten älteren Menschen mit Mehrfacherkrankungen in China, wie Vertrauensverhältnis zu Pflegekräften und Sturzpräventionswissen mit Sturzrisikobewusstsein assoziiert sind.",
+  "result": "Höheres Vertrauen zur Pflegekraft (B=0,347, p<0,05) und besseres Wissen zur Sturzprävention (B=0,332, p<0,001) waren unabhängig mit höherem Sturzrisikobewusstsein assoziiert. Das Modell erklärte 54% der Varianz im Sturzrisiko (R²=0,540). Höheres Alter, höheres Einkommen, Angst vor Stürzen und frühere Stürze waren ebenfalls signifikant.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255554",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Wang Q et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fendo.2026.1914621",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, direkt übertragbar auf deutsche DMP und Leitlinien zu Nierenschutz",
+  "title": "Dreifachtherapie (RAS-Hemmer, SGLT2-Inhibitor, Finerenon) besserte Nierenergebnisse bei Diabetes und CKD mehr als Zweifachtherapie",
+  "sum": "Diese Metaanalyse von 5 Studien (n=11.916) verglich dreifache medikamentöse Therapie mit dualen oder Plazebo-Regimen bei Patienten mit chronischer Nierenkrankheit und Typ-2-Diabetes.",
+  "result": "Dreifachtherapie zeigte niedrigere Hazards für composite renale Outcomes im Vergleich zu RAS-Hemmer + SGLT2-Inhibitor (HR 0,28) und RAS-Hemmer + Finerenon (HR 0,19). Urinaräquotient Albumin-Kreatinin sank um 42,3%. Für kardiovaskuläre Outcomes waren Unterschiede nicht signifikant. Hyperkalämie-Risiko war mit RAS + Finerenon niedriger als mit Dreifachtherapie (RR 0,76), aber höher als mit RAS + SGLT2i.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254392",
+  "journal": "Health Serv Res",
+  "year": "2027",
+  "author": "Koukounas KG et al.",
+  "pubdate": "Feb. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/1475-6773.70200",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Finanzierungssystem fundamental anders als deutsche Sozialversicherung, aber Versorgungsgerechtigkeit relevant",
+  "title": "Zahlungspolitik-Änderung erhöhte Fahrtdistanzen für dialysepflichtige Duale Versicherte um 7,37%",
+  "sum": "Diese Differenz-in-Differenzen-Analyse untersuchte, wie die Einführung von ‚Lesser-of'-Zahlungsrichtlinien in US-Bundesstaaten die Dialyseversorung für dual-eligible Patienten (Medicare + Medicaid) beeinflusste.",
+  "result": "In Behandlungsstaaten stieg unbezahlte Patienten-Zuzahlung um 36,82 Dollar/Patient-Monat. Dual-eligible Patienten fuhren 7,37% weitere Strecken zur Dialyse (p<0,01), während nicht-dual-eligible Patienten keine Veränderung zeigten (-0,18%). Keine signifikanten Veränderungen in 3-Monats-Mortalität, Hospitalisierung oder Einrichtungsqualität.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43223220",
+  "journal": "Lancet Healthy Longev",
+  "year": "2026",
+  "author": "Saengkrajang G et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.lanhl.2026.100947",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Britisches Gesundheitssystem (NHS), vergleichbar mit deutschen Strukturen bei kardiovaskulären Notfällen",
+  "title": "Invasive Strategie bei älteren Patienten mit Mehrfacherkrankung und Herzinfarkt ohne ST-Hebung brachte keinen Vorteil",
+  "sum": "Diese randomisierte Studie untersuchte, ob eine invasive Strategie (Koronarangiographie mit Revaskularisierung) älteren Patienten mit Mehrfacherkrankung und NSTEMI besser hilft als konservative Behandlung.",
+  "result": "Bei 1.517 randomisierten Patienten (58,3% moderate, 41,7% schwere Mehrfacherkrankung) zeigte die invasive Strategie keinen Unterschied zum konservativen Vorgehen: kardiovaskulärer Tod oder Reinfarkt (moderate: HR 0,90, schwer: HR 0,97). Auch keine signifikante Interaktion mit Multimorbidität (p=0,70). Schwere Transitorische ischämische Attacken waren häufiger mit invasiver Strategie in der schweren Gruppe (HR 4,45).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43251561",
   "journal": "J Int Med Res",
   "year": "2026",
