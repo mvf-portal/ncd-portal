@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43260104",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhang P et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1987221",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China (Wuhan, Hubei), multizentrisches Krankenhaus, Modell für psychometrische Assessments in Krankenversorgung übertragbar",
+  "title": "Bewältigung und Schlafqualität bei älteren Hospitalisierten mit Chronikerkrankungen",
+  "sum": "Querschnittstudie (n=1.760) hospitalisierter älterer Erwachsener mit Chronikerkrankungen zur Assoziation von Bewältigungsstil mit Schlafqualität über Depression/Angst (PSQI, PHQ-9, GAD-7, MCMQ).",
+  "result": "Schlechte Schlafqualität (PSQI>5) bei 59,9%. Konfrontationsbewältigung korrelierte schwach negativ mit PSQI (r=-0,089) und positiv mit Depression (r=0,086) und Angst (r=0,073). Depression als Mediator sensitiv gegenüber Itemspezifikation; keine stabilen indirekten Pfade. Ergebnis explorativ, keine Kausalität etabliert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43256828",
+  "journal": "J Korean Med Sci",
+  "year": "2026",
+  "author": "Yang EM et al.",
+  "pubdate": "28.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3346/jkms.2026.41.e324",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, nationale Registerdaten, Muster der Ungleichheit in Nierenersatzversorgung für Vergleich mit deutschem System relevant",
+  "title": "Nierenersatztherapie bei Kindern: Transplantation nur bei wohlhabenderen Kindern verfügbar",
+  "sum": "Nationale Kohortenstudie (n=2.212, Alter <30 Jahre) mit Nierenersatztherapie 2012–2017 zur Inzidenz, Modalitätsmuster und Überlebens-Disparitäten nach Einkommen und Region.",
+  "result": "Altersadjustierte Inzidenz pro Million: 2012 bis 2015 gestiegen (10,5→14,6 unter 10-Jährige), dann 2017 fallend (9,5). Peritonealdialyse Initialmodalität (69–77%), Nierentransplantation (KT) 12–17%. KT als Erstlinie häufiger bei höherem Einkommen, in Ballungsräumen und bei jüngeren Kindern; adjustierte HR für KT vs. PD 0,303 (95% CI 0,154–0,595) – signifikant besseres Überleben mit KT. Starke Disparitäten.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43228619",
+  "journal": "Nefrologia (Engl Ed)",
+  "year": "2026",
+  "author": "Paraíso V et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.nefroe.2026.501629",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanische Realdaten, vergleichbares Versicherungssystem, Dossierfähigkeit für DMP-Integration prüfenswert",
+  "title": "SGLT2-Inhibitoren bei Peritonealdialyse: 21% der Patienten profitieren",
+  "sum": "Spanische Befragung von 53 Peritonealdialyse-Zentren zur klinischen Praxis mit SGLT2-Inhibitoren bei 2368 Patienten.",
+  "result": "499 (21,1%) Peritonealdialysepatienten erhielten SGLT2i, davon 175 (35%) nach Dialysestart. Hauptindikation war Herzinsuffizienz (63%), gefolgt von Erhalt der Restnierfunktion (53,7%). Nur 9 Patienten (1,8%) setzten das Medikament ab; 52 Zentren interessierten sich für eine prospektive Studie. Die Praxis weicht von restriktiven Leitlinien ab und zeigt hohes Sicherheitsprofil.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43218514",
+  "journal": "Fluids Barriers CNS",
+  "year": "2026",
+  "author": "Kleftogiannis D et al.",
+  "pubdate": "29.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12987-026-00886-3",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, EU-Prüfverfügung, akademisches Zentrum – transferierbar für europäische MS-Zentren mit Multiomik-Kapazität",
+  "title": "Intrathekale Stammzelltherapie bei MS: lokale CSF-Veränderungen ohne systemische Immunmodulation",
+  "sum": "Randomisierte Crossover-Studie (n=18) mit interthekaler MSC-Injektion bei progressiver MS, kombiniert mit Blut- und Liquor-Multiomik-Analysen zur Mechanismusaufklärung.",
+  "result": "Kein neuroregenerativer Effekt auf Primärendpunkt; lokale CSF-Proteinveränderungen (extrazellulär-Matrix, Entzündung, Metabolik) ohne breite periphere Immunmodulation. Heterogene Responsiveness je nach Nebenwirkungen/MRT-Befunden statt uniformer Effekt. Schwache Kopplung zwischen Blut und CSF.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43143011",
+  "journal": "Clin Neurol Neurosurg",
+  "year": "2026",
+  "author": "Kiss I et al.",
+  "pubdate": "27.11.2026",
+  "added": "05.12.2026",
+  "doi": "10.1016/j.clineuro.2026.109708",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, deutsche Klinikdaten, Hybrid-OR-Standard in Neurozentern prüfenswert",
+  "title": "Hybrid-OP für chronisches Subduralhämatom senkt Anästhesiezeit um 38 Minuten",
+  "sum": "Retrospektive Vergleichsanalyse (13 Hybrid vs. 11 zweizeitig) für kombinierte MMA-Embolisation und Burr-hole-Evakuation zur Blutungsbehandlung.",
+  "result": "Hybrid-Workflow vollständig in 13/13 Fällen durchführbar. Anästhesiezeit 155 vs. 187 min (p=0,006), Patientenzeit im OP 123 vs. 201 min (p=0,007), geschätzte Raumkosten 959 vs. 2359 Euro pro Fall (p<0,001). Embolisationsqualität (EMMA 3), Hospitalaufenthalt und Strahlenbelastung ohne signifikante Unterschiede.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43126175",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Slutzman JE et al.",
+  "pubdate": "02.12.2026",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101540",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbare Sozialversicherung, Basis für LCA-Bewertung schwedischer DMP-ähnlicher Programme",
+  "title": "CKD-Versorgung in Schweden: 12.589 Tonnen CO₂ für 24.660 Patienten, Dialyse am intensivsten",
+  "sum": "Bevölkerungsgestützte Analyse von Gesundheits-Treibhausgasemissionen (Scope 1–3) für alle CKD-Patienten in Region Halland 2019 (n=24.660, 80% mit Komorbiditäten).",
+  "result": "Gesamtemissionen 12.589 Tonnen CO₂-Äquivalent; pro Patient dialysepflichtig 8.144 kg CO₂e (höchste Rate), CKD 3a 445 kg CO₂e (niedrigste, aber größte Gesamtzahl). Pro Einzelleistung: Chirurgie 67,7 kg, Hämodialyse 35,8 kg. Scope-3-Emissionen (Materialien, Lieferketten) dominierten. Frühere Intervention könnte Umweltbelastung senken.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257731",
   "journal": "Prev Chronic Dis",
   "year": "2026",
