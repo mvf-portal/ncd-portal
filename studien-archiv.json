@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43263995",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Aggarwal P et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.2014786",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Indien, Low-Income-Setting; Prinzipien auf deutsche Früherkennung übertragbar",
+  "title": "Indiens Präventionslücke zwischen 19 und 30 Jahren: Risikogruppen werden übersehen",
+  "sum": "Politikanalyse mit Metaanalyse und indischen Daten: zeigt Versorgungslücke für 20–29-Jährige zwischen Jugendprogramm (bis 19) und NCD-Screening (ab 30); 62,5 % psychischer Störungen treten vor dem 25. Geburtstag auf.",
+  "result": "Zwölfjährige Zeitdifferenz zwischen medianem Erkrankungsbeginn psychischer Störungen (18 Jahre) und NCD-Screening (30 Jahre). Rauchen und Tabakkonsum werden zu 59,9 % bzw. 52,2 % zwischen 15 und 24 Jahren initiiert. Universität als Hub für Prävention erreicht 43,3 Millionen Studierende (GER 28,4 %).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263867",
+  "journal": "J Pak Med Assoc",
+  "year": "2026",
+  "author": "Khawaja N et al.",
+  "pubdate": "Nov. 2026",
+  "added": "01.01.2027",
+  "doi": "10.47391/JPMA.30264",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Pakistan, tertäre Klinik; Mehrfacherkrankung Psyche-Atemwege zeigt hohes Versorgungsdefizit",
+  "title": "Depression und Angst verschlechtern Lebensqualität bei COPD um durchschnittlich 23 Punkte",
+  "sum": "Querschnittsstudie an 192 COPD-Patienten (61,4 ± 9,7 Jahre): Prävalenz und Auswirkung von Depression und Angst auf gesundheitsbezogene Lebensqualität.",
+  "result": "Depression 34,9 %, Angst 38,5 %. Nach Adjustierung für Störvariablen: Depression/Angst stärker mit schlechterer Lebensqualität assoziiert als COPD-Dauer oder Inaktivität; mittlere Differenz HR-QoL 22,9 Punkte höher (95%-KI 18,3–27,5; p < 0,001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43259934",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Fang J et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1948245",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Hospitalsdaten; epidemiologisches Muster in Südostasien relevant",
+  "title": "Hepatitis-B-Prävalenz in China: junge Erwachsene und Schwangere erfordern gezielt Prävention",
+  "sum": "Retrospektive Prävalenzanalyse von 195.002 Patienten eines südchinesischen Krankenhauses: HBsAg-Positivität 10,60 %, Peak in 36–45 Jahren, höher bei Hospitalisierten; 556 schwangere Frauen und 26 Kinder mit HBV-DNA positiv.",
+  "result": "Gesamtprävalenz HBsAg 10,60 % (95%-KI 10,47–10,74). Geschlechtsspezifische Unterschiede in Altersgruppen 24–65 Jahre (χ² = 102,7–231,9, alle p < 0,0001). Von 15.622 HBV-DNA-Positiven: 3,56 % Schwangere, 0,17 % Kinder. 28,92 % mit Viruslast > 200.000 IU/ml. Jährliche Schwankungen signifikant (χ² = 163,80, p < 0,0001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43216044",
+  "journal": "Eur Radiol Exp",
+  "year": "2026",
+  "author": "Kaster L et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1186/s41747-026-00882-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (TUM München), klinisches Prototypsystem, technische Übertragbarkeit gegeben",
+  "title": "Dunkelfeld-Röntgen verbessert Früherkennung von Emphysem und COVID-19-Pneumonie",
+  "sum": "Retrospektive Genauigkeitsstudie an 182 Patienten (60 ± 14 Jahre) an deutschem Krankenhaus: Dunkelfeld-Radiographie vs. konventionelles Röntgen bei Emphysem und COVID-19-Pneumonie.",
+  "result": "Dunkelfeld verbesserte AUC für Emphysem von 0,56 auf 0,69 (p < 0,001) und COVID-19 von 0,76 auf 0,83 (p = 0,001). Gesamterkrankungserkennung AUC 0,69 → 0,78 (Differenz 0,09; 95%-KI 0,05–0,14; p < 0,001). Falsch-Negative sanken, Leserübereinstimmung κ von 0,47 auf 0,57 (p < 0,001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43138881",
+  "journal": "Soc Sci Med",
+  "year": "2026",
+  "author": "Reinsch S et al.",
+  "pubdate": "01.12.2026",
+  "added": "04.12.2026",
+  "doi": "10.1016/j.socscimed.2026.120117",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Israel, Gesundheitssysteme mit unterschiedlichen Familienplanungsressourcen",
+  "title": "Mutterschaft mit Mukoviszidose: kulturelle und medizinische Faktoren beeinflussen Familienplanung unterschiedlich",
+  "sum": "Qualitative Vergleichsstudie mit 29 Interviews in Deutschland und Israel: Frauen mit Mukoviszidose treffen Entscheidungen zur Mutterschaft unter Einfluss kultureller, medizinischer und institutioneller Faktoren; die Zahl der Kinder pro Frau unterscheidet sich deutlich zwischen den Ländern.",
+  "result": "Reproduktive Entscheidungsfindung ist ein dynamischer Aushandlungsprozess zwischen persönlichen Wünschen und Versorgungsbedingungen. Die Studie dokumentiert, dass verbesserte Therapien Schwangerschaften zwar ermöglichen, aber institutionelle Unterstützung unterschiedlich ausgestaltet ist.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43057990",
+  "journal": "Pancreatology",
+  "year": "2026",
+  "author": "Visser IJ et al.",
+  "pubdate": "16.11.2026",
+  "added": "19.11.2026",
+  "doi": "10.1016/j.pan.2026.10.033",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europa (Niederlande, Finnland, Deutschland), Expert*innen-Survey; aktuelles Versorgungswissen abbildend",
+  "title": "Europäische Pankreatologen bevorzugen endoskopische Therapie vor Chirurgie bei chronischer Pankreatitis",
+  "sum": "Internationale Online-Befragung von 95 Pankreatologen (59 Gastroenterologen, 36 Chirurgen, Erfahrung Median 15 Jahre) zu Behandlung symptomatischer chronischer Pankreatitis mit Gangeobstruktion.",
+  "result": "65 % lehnen ASGE-Empfehlung Primärchirurgie ab. 95 % stimmen zu, dass Teilgruppe initial endoskopisch behandelt werden sollte. 86 % der Gastroenterologen führen Pankreatoskopie-gesteuerte Lithotripsie durch. 81 % favorisieren Endoskopie bei Ductus-Steinen > 5 mm im Kopf + Dilatation > 5 mm.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43260104",
   "journal": "Front Public Health",
   "year": "2026",
